@@ -1,5 +1,7 @@
 ## Stages
 
+https://stat.ink/api-info/stage3
+
 | English name         | stat.ink key           | SplatNet 3 key |
 | -------------------- | ---------------------- | -------------- |
 | Eeltail Alley        | `gonzui`, `alley`      |                |
@@ -22,6 +24,8 @@
 | Sockeye Station |              |                |
 
 ## Main weapons
+
+https://stat.ink/api-info/weapon3
 
 | English name        | stat.ink key       | SplatNet 3 key |
 | ------------------- | ------------------ | -------------- |
@@ -93,7 +97,7 @@
 | Sprinkler           | `sprinkler`        |                |
 | Fizzy Bomb          | `tansanbomb`       |                |
 | Torpedo             | `torpedo`          |                |
-| Angle Shooter       |                    |                |
+| Angle Shooter       | `linemarker`       |                |
 
 ## Special weapons
 
@@ -105,16 +109,16 @@
 | Ink Storm            | `amefurashi`           |                |
 | Booyah Bomb          | `nicedama`             |                |
 | Ultra Stamp          | `ultrahanko`           |                |
-| Big Bubbler          |                        |                |
-| Crab Tank            |                        |                |
-| Trizooka             |                        |                |
-| Killer Wail 5.1      |                        |                |
-| Zipcaster            |                        |                |
-| Ink Vac              |                        |                |
-| Triple Inkstrike     |                        |                |
-| Tacticooler          |                        |                |
-| Wave Breaker         |                        |                |
-| Reefslider           |                        |                |
+| Big Bubbler          | `greatbarrier`         |                |
+| Crab Tank            | `kanitank`             |                |
+| Trizooka             | `ultrashot`            |                |
+| Killer Wail 5.1      | `megaphone51`          |                |
+| Zipcaster            | `shokuwander`          |                |
+| Ink Vac              | `kyuinki`              |                |
+| Triple Inkstrike     | `tripletornado`        |                |
+| Tacticooler          | `energystand`          |                |
+| Wave Breaker         | `hopsonar`             |                |
+| Reefslider           | `sameride`             |                |
 | Rainmaker            |                        |                |
 
 ## Gear

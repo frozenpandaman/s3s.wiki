@@ -80,8 +80,9 @@ https://stat.ink/api-info/weapon3
 | Splat Brella        | `parashelter`      |                |
 | Tenta Brella        | `campingshelter`   |                |
 | Undercover Brella   | `spygadget`        |                |
-| Tri-Stringer        |                    |                |
-| Splatana Wiper      |                    |                |
+| Tri-Stringer        | `tristringer`      |                |
+| Splatana Wiper      | `drivewiper`       |                |
+| Splatana Stamper    | `jimuwiper`        |                |
 
 ## Sub weapons
 

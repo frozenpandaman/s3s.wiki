@@ -1,90 +1,119 @@
-## Banners
-![image](https://user-images.githubusercontent.com/7245874/186597459-fa6d661f-9f49-48ae-8ad4-ba4822e57b3b.png)
-
 ## Titles
 
-_* Not in Splatfest World Premiere_
+_*Not in Splatfest World Premiere_
 
-| First part (en)   | Second part (en)         |
-|-------------------|--------------------------|
-| Apprentice        | Agent 3                  |
-| Attention-Seeking | *Bass Dropper            |
-| Blissed-Out       | *C-Side Superfan         |
-| *Big-Money        | Champ                    |
-| Chaotic           | Chow Hound               |
-| Chilled-Out       | Clock Puncher            |
-| *Clocked-Out      | Clubgoer                 |
-| Dandy             | Deep Cut Fan             |
-| Dangerous         | Fashionista              |
-| Day-Seizing       | Maestro                  |
-| *Faithful         | *Man-o'-Wardrobe Regular |
-| *Fiery            | Monarch                  |
-| *Fightin'         | *Moon                    |
-| Fishy             | *Mother                  |
-| *Flashy           | *Mountain Guru           |
-| *Floaty           | *Muscle                  |
-| *Fluttering       | *Mystery                 |
-| *Fragrant         | *Naut Couture Regular    |
-| *Freewheelin'     | *Novice                  |
-| *Fresh            | *Object of Affection     |
-| *Fresh-Catch      | *Octo Life               |
-| *Full-Throttle    | *Octoling Soldier        |
-| *Fully            | Octopus                  |
-| *Hotlantis        | Office Drone             |
-| Homecoming        | Paradigm                 |
-| Inkless           | *Part-Timer              |
-| Ink-Sloshing      | Party Lover              |
-| Late-Night        | Pop Star                 |
-| Nice              | Raider                   |
-| Nostalgic         | Ringleader               |
-| Orderly           | Rookie                   |
-| Peppy             | Salmon                   |
-| Slapdash          | Sea Creature             |
-| *Southpaw         | Squid                    |
-| Spineless         | Squid Roller             |
-| Splatlandian      | Squid Surger             |
-| Splatoon          | Student                  |
-| *Splatsville's    | Sushi                    |
-| Stormy            | Turf Warrior             |
-| Swole             | Youngster                |
-| Third-Gen         | Youth                    |
-| Unrivaled         |                          |
-| Wannabe           |                          |
-| Wicked-Fresh      |                          |
+First part (en)| First part (ja)
+-----|-----
+Apprentice| ?
+Attention-Seeking| ?
+Blissed-Out| ?
+*Big-Money| ?
+Chaotic| 混沌の
+Chilled-Out| 冷静沈着な
+*Clocked-Out| ?
+Dandy| ?
+Dangerous| キケンな
+Day-Seizing| ?
+*Faithful| ?
+*Fiery| ?
+*Fightin'| ?
+Fishy| ?
+*Flashy| ?
+*Floaty| ?
+*Fluttering| ?
+*Fragrant| ?
+*Freewheelin'| ?
+*Fresh| イカした
+*Fresh-Catch| ?
+*Full-Throttle| ?
+*Fully| ?
+*Hotlantis| ?
+Homecoming| 帰ってきた
+Inkless| インク切れの
+Ink-Sloshing| ?
+Late-Night| 夜更かしの
+Nice| ナイスな
+Nostalgic| 久しぶりの
+Orderly| 秩序の
+Peppy| ?
+Slapdash| 付け焼き刃の
+*Southpaw| ?
+Spineless| 揚げ足の速い
+Splatlandian| バンカラな
+Splatoon| スプラトゥーンの
+*Splatsville's| *バンカラ街の
+Stormy| 荒波の
+Swole| ムキムキの
+Third-Gen| 三代目
+Unrivaled| 無敵の
+Wannabe| ?
+Wicked-Fresh| 塗りたくる
+?| 今を楽しむ
+?| おいしい
+?| *買い物好きの
+?| かけだしの
+?| サバよんだ
+?| *週未の
+?| ハッピーな
+?| ヒーローになりたい
+?| *左利き
+?| ピチピチの
+?| *まことの
 
+Second part (en)| Second part (ja)
+-----|-----
+Agent 3| 3号
+*Bass Dropper| ベーシスト
+*C-Side Superfan| *C-Sideファン
+Champ| チャンピオン
+Chow Hound| 食いしんぼう
+Clock Puncher| 切りこみ隊長
+Clubgoer| パリピ
+Deep Cut Fan| すりみ連合ファン
+Fashionista| ファッショニスタ
+Maestro| ?
+*Man-o'-Wardrobe Regular| *ワク屋常連
+Monarch| 王者
+*Moon| ?
+*Mother| ?
+*Mountain Guru| ?
+*Muscle| ?
+*Mystery| ?
+*Naut Couture Regular| ?
+*Novice| ?
+*Object of Affection| ?
+*Octo Life| ?
+*Octoling Soldier| ?
+Octopus| タコ
+Office Drone| 会社員
+Paradigm| ?
+*Part-Timer| アルバイター
+Party Lover| お祭り好き
+Pop Star| アイドル
+Raider| ?
+Ringleader| 番長
+Rookie| ルーキー
+Salmon| シャケ
+Sea Creature| 魚介類
+Squid| イカ
+Squid Roller| イカローラー
+Squid Surger| イカノボラー
+Student| 学生
+Sushi| お寿司
+Turf Warrior| ナワバリバトル好き
+Youngster| 若者
+Youth| 赤ちゃん
+?| *配管工
+?| *配信者
+?| *ハイドラント使い
+?| *バイトリーダー
+?| *バイリンガル
+?| *パイロット
+?| *破壊神
+?| *バケットスロッシャー使い
+?| *覇者
+?| 天才
+?| *申し子
 
-| First part (ja)    | Second part (ja)   |
-|--------------------|--------------------|
-| 荒波の                | 3号                 |
-| イカした               | アイドル               |
-| 今を楽しむ              | 赤ちゃん               |
-| インク切れの             | アルバイター             |
-| おいしい               | イカ                 |
-| *買い物好きの            | イカノボラー             |
-| 帰ってきた              | イカローラー             |
-| かけだしの              | 王者                 |
-| キケンな               | お寿司                |
-| 混沌の                | お祭り好き              |
-| サバよんだ              | *C-Sideファン         |
-| 三代目                | 会社員                |
-| スプラトゥーンの           | 学生                 |
-| *週未の               | 魚介類                |
-| 秩序の                | 切りこみ隊長             |
-| 付け焼き刃の             | 食いしんぼう             |
-| ナイスな               | シャケ                |
-| 揚げ足の速い             | すりみ連合ファン           |
-| 塗りたくる              | タコ                 |
-| ハッピーな              | チャンピオン             |
-| バンカラな              | 天才                 |
-| *バンカラ街の            | ナワバリバトル好き          |
-| ヒーローになりたい          | パリピ                |
-| 久しぶりの              | 番長                 |
-| *左利き               | ファッショニスタ           |
-| ピチピチの              | ベーシスト              |
-| *まことの              | *申し子               |
-| *目立ちたがりな           | ルーキ                |
-| ムキムキの              | 若者                 |
-| 無敵の                | *ワク屋常連             |
-| 目立ちたがりな            |                    |
-| 夜更かしの              |                    |
-| 冷静沈着な              |                    |
+## Banners
+![image](https://user-images.githubusercontent.com/7245874/186597459-fa6d661f-9f49-48ae-8ad4-ba4822e57b3b.png)

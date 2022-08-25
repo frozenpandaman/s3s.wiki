@@ -38,7 +38,7 @@ Orderly| 秩序の
 Peppy| ?
 Slapdash| 付け焼き刃の
 *Southpaw| ?
-Spineless| 揚げ足の速い
+Spineless| 逃げ足の速い
 Splatlandian| バンカラな
 Splatoon| スプラトゥーンの
 *Splatsville's| *バンカラ街の

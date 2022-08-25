@@ -72,7 +72,7 @@ Clubgoer| パリピ
 Deep Cut Fan| すりみ連合ファン
 Fashionista| ファッショニスタ
 Maestro| ?
-*Man-o'-Wardrobe Regular| *ワク屋常連
+*Man-o'-Wardrobe Regular| *フク屋常連
 Monarch| 王者
 *Moon| ?
 *Mother| ?

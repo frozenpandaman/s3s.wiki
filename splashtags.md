@@ -1,26 +1,5 @@
 ## Banners
-
-* Purple arrows on gold
-* Orange arrows on cyan
-* Green arrows on orange
-* Yellow arrows on blue
-* Purple graffiti w/ orange
-* Orange graffiti w/ cyan
-* Dark gray graffiti w/ lime
-* Cyan graffiti w/ orange
-* Cyan flames on green
-* Red flames on orange
-* Purple flames on blue
-* Pink flames on purple
-* Stickers 1 (barcode on left)
-* Stickers 2 (button on left)
-* Stickers 3 (yellow on right)
-* Stickers 4 (nametag on left)
-* Red
-* Blue
-* Green
-* Orange
-* Wakaba mark (yellow/green)
+![image](https://user-images.githubusercontent.com/7245874/186597459-fa6d661f-9f49-48ae-8ad4-ba4822e57b3b.png)
 
 ## Titles
 
@@ -76,7 +55,7 @@ _* Not in Splatfest World Premiere_
 
 | First part (ja)    | Second part (ja)   |
 |--------------------|--------------------|
-| 荒波の                | 3呉                 |
+| 荒波の                | 3号                 |
 | イカした               | アイドル               |
 | 今を楽しむ              | 赤ちゃん               |
 | インク切れの             | アルバイター             |

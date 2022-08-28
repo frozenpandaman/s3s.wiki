@@ -134,6 +134,7 @@ https://stat.ink/api-info/weapon3
 | BlobMob Mask            |                            |                |
 | Blowfish Bell Hat       | `blowfish_bell_hat`        |                |
 | Cephalo Pods            |                            |                |
+| Classic Bowler          |                            |                |
 | Designer Headphones     | `designer_headphones`      |                |
 | Double Egg Shades       | `double_egg_shades`        |                |
 | Fake Contacts           | `fake_contacts`            |                |
@@ -142,12 +143,20 @@ https://stat.ink/api-info/weapon3
 | Fugu Bell Hat           | `fugu_bell_hat`            |                |
 | Full Moon Glasses       | `full_moon_glasses`        |                |
 | Golf Visor              | `golf_visor`               |                |
+| Home-Team Catcher       |                            |                |
+| Howdy Hat               |                            |                |
+| Ink-Black Flap Cap      |                            |                |
+| Invisifloats            |                            |                |
 | Knitted Hat             | `knitted_hat`              |                |
+| Moto Shades             |                            |                |
+| Ocho OctoPhones         |                            |                |
+| Party Hard Hat          |                            |                |
 | Retro Framers           |                            |                |
 | Safari Hat              | `safari_hat`               |                |
 | Short Beanie            | `short_beanie`             |                |
 | Sneaky Beanie           | `sneaky_beanie`            |                |
 | Squidband               |                            |                |
+| Squidbeak Shield        |                            |                |
 | Squidlife Headphones    | `squidlife_headphones`     |                |
 | Squidvader Cap          | `squidvader_cap`           |                |
 | Studio Headphones       | `studio_headphones`        |                |
@@ -204,33 +213,44 @@ https://stat.ink/api-info/weapon3
 | Amber Sea Slug Hi-Tops    | `amber_sea_slug_hi_tops`    |                |
 | Annaki Habaneros          | `annaki_habaneros`          |                |
 | Arrow Pull-Ons            | `arrow_pull_ons`            |                |
+| Arrow Toesies Blu         |                             |                |
 | Black Flip-Flops          | `black_flip_flops`          |                |
 | BlobMob Flip-Flops        |                             |                |
 | Blue Lo-Tops              | `blue_lo_tops`              |                |
 | Blue Power Stripes        | `blue_power_stripes`        |                |
 | Choco Clogs               | `blue_power_stripes`        |                |
 | Dark-Roast Boaties        |                             |                |
-| Red Hi-Horses             | `red_hi_horses`             |                |
+| Desert Chukkas            |                             |                |
+| E-JECT 30XX               |                             |                |
 | Force ReBoots             |                             |                |
 | Hunter Hi-Tops            | `hunter_hi_tops`            |                |
 | Hunting Boots             | `hunting_boots`             |                |
+| Mako Bucket Hi-Tops       |                             |                |
 | Moto Boots                | `moto_boots`                |                |
 | Orange Arrows             | `orange_arrows`             |                |
 | Orange Dadfoot Sandals    |                             |                |
 | Oyster Clogs              | `oyster_clogs`              |                |
+| Pink Dadfoot Sandals      |                             |                |
 | Punk Cherries             | `punk_cherries`             |                |
 | Punk Whites               | `punk_whites`               |                |
 | Red & Black Squidkid IV   | `red_and_black_squidkid_iv` |                |
 | Red FishFry Sandals       | `red_fishfry_sandals`       |                |
+| Red Hi-Horses             | `red_hi_horses`             |                |
 | Red Hi-Tops               | `red_hi_tops`               |                |
+| Slamgerine Slip-Ons       |                             |                |
 | Snowy Down Boots          | `snowy_down_boots`          |                |
 | Squid-Stitch Slip-Ons     | `squid_stitch_slip_ons`     |                |
 | Strapping Whites          | `strapping_whites`          |                |
+| Suede Bosses              |                             |                |
+| Sunset Orca Hi-Tops       |                             |                |
 | Tan Work Boots            | `tan_work_boots`            |                |
 | Tea-Green Hunting Boots   | `tea_green_hunting_boots`   |                |
+| Tenya OctoReds            |                             |                |
 | Trail Boots               | `trail_boots`               |                |
 | Truffle Canvas Hi-Tops    | `truffle_canvas_hi_tops`    |                |
 | Turquoise Kicks           | `turquoise_kicks`           |                |
+| U Jellys                  |                             |                |
+| White 3-Straps            |                             |                |
 | Yellow FishFry Sandals    | `yellow_fishfry_sandals`    |                |
 | Zombie Hi-Horses          | `zombie_hi_horses`          |                |
 
@@ -238,22 +258,40 @@ https://stat.ink/api-info/weapon3
 
 | English name              | stat.ink key                | SplatNet 3 key |
 | ------------------------- | --------------------------- | -------------- |
+| Ability Doubler           | `ability_doubler`           |                |
+| Comeback                  | `comeback`                  |                |
+| Drop Roller               | `drop_roller`               |                |
+| Haunt                     | `haunt`                     |                |
 | Ink Recovery Up           | `ink_recovery_up`           |                |
 | Ink Resistance Up         | `ink_resistance_up`         |                |
 | Ink Saver (Main)          | `ink_saver_main`            |                |
+| Ink Saver (Sub)           | `ink_saver_sub`             |                |
 | Intensify Action          |                             |                |
+| Last-Ditch Effort         | `last_ditch_effort`         |                |
+| Ninja Squid               | `ninja_squid`               |                |
+| Object Shredder           | `object_shredder`           |                |
+| Opening Gambit            | `opening_gambit`            |                |
 | Quick Respawn             | `quick_respawn`             |                |
+| Quick Super Jump          | `quick_super_jump`          |                |
+| Respawn Punisher          | `respawn_punisher`          |                |
 | Run Speed Up              | `run_speed_up`              |                |
 | Special Charge Up         | `special_charge_up`         |                |
 | Special Power Up          | `special_power_up`          |                |
 | Special Saver             | `special_saver`             |                |
+| Stealth Jump              | `stealth_jump`              |                |
 | Sub Power Up              | `sub_power_up`              |                |
 | Sub Resistance Up         |                             |                |
+| Swim Speed Up             | `swim_speed_up`             |                |
 | Tenacity                  | `tenacity`                  |                |
+| Thermal Ink               | `thermal_ink`               |                |
 
 ## Splatfest ranks
 
-...
+* Fan
+* Fiend
+* Defender
+* Champion
+* Ruler
 
 ## Profile colors, lockers, etc. (?)
 

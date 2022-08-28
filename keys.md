@@ -293,6 +293,18 @@ https://stat.ink/api-info/weapon3
 * Champion
 * Ruler
 
+* Salmon Run ranks
+
+* Apprentice
+* Part-Timer
+* Go-Getter
+* Overachiever
+* Profreshional Part-Timer
+* Profreshional +1
+* Profreshional +2
+* Profreshional +3
+* Eggsecutive VP
+
 ## Profile colors, lockers, etc. (?)
 
 ...

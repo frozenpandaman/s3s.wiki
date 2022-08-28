@@ -22,10 +22,36 @@
 * ⚪ #1 Ink Vac User / キューインキ No.1
 * ⚪ #1 Killer Wail 5.1 User / メガホンレーザー5.1ch No.1
 * ⚪ #1 Tacticooler User / エナジースタンド No.1
+* ⚪ #1 Tenta Missiles User
 * ⚪ #1 Triple Inkstrike User / トリプルトルネード No.1
+* ⚪ #1 Trizooka User
 * ⚪ #1 Ultra Stamp User / ウルトラハンコ No.1
 * ⚪ #1 Wave Breaker User / ホップソナー No.1
 * ⚪ #1 Zipcaster User / ショクワンダー No.1
+
+### CB, RM, TC
+
+#1 Score Booster
+
+### Clam Blitz
+
+#2 Clam Carrier
+
+### Splat Zones
+
+#1 Splat Zone Hero
+#1 Splat Zone Inker
+
+### Tower Control
+
+#1 Checkpoint Breaker
+Record-Score Setter
+
+### Rainmaker
+
+#1 Rainmaker Carrier
+#1 Score Booster
+
 
 ### Other
 * 🟡 #1 Super Jump Spot / 味方のジャンプ先 No.1

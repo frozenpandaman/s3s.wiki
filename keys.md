@@ -293,7 +293,7 @@ https://stat.ink/api-info/weapon3
 * Champion
 * Ruler
 
-* Salmon Run ranks
+## Salmon Run ranks
 
 * Apprentice
 * Part-Timer

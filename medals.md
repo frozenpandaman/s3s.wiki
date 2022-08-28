@@ -16,7 +16,10 @@
 * ⚪ #1 Ink Consumer
 
 ### Specials
+* ⚪ #1 Big Bubbler User
+* ⚪ #1 Ink Vac User
 * ⚪ #1 Tacticooler User
+* ⚪ #1 Triple Inkstrike User
 * ⚪ #1 Ultra Stamp User
 * ⚪ #1 Wave Breaker User
 * ⚪ #1 Zipcaster User

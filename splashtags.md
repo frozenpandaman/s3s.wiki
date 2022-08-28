@@ -8,6 +8,7 @@ Apprentice| ?
 Attention-Seeking| ?
 Blissed-Out| ?
 *Big-Money| ?
+*Careless| ?
 Chaotic| 混沌の
 Chilled-Out| 冷静沈着な
 *Clocked-Out| ?
@@ -64,6 +65,7 @@ Second part (en)| Second part (ja)
 -----|-----
 Agent 3| 3号
 *Bass Dropper| ベーシスト
+*Big Curls| ?
 *C-Side Superfan| *C-Sideファン
 Champ| チャンピオン
 Chow Hound| 食いしんぼう

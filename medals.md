@@ -13,10 +13,12 @@
 * 🟡 #1 Home-Base Inker
 * ⚪ #2 Home-Base Inker
 * 🟡 #1 Enemy-Base Inker
+* ⚪ #2 Enemy-Base Inker
 * ⚪ #1 Ink Consumer
 
 ### Specials
 * ⚪ #1 Big Bubbler User
+* ⚪ #1 Crab Tank User
 * ⚪ #1 Ink Vac User
 * ⚪ #1 Tacticooler User
 * ⚪ #1 Triple Inkstrike User

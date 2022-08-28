@@ -16,6 +16,7 @@
 * ⚪ #1 Ink Consumer
 
 ### Specials
+* ⚪ #1 Tacticooler User
 * ⚪ #1 Ultra Stamp User
 * ⚪ #1 Wave Breaker User
 * ⚪ #1 Zipcaster User

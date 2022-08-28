@@ -7,57 +7,66 @@
 * ⚪ #2 Splat Assister / アシスト数 No.2
 * ⚪ First Splat! / ファーストスプラット
 
-### Inking
+### Turf War
 * 🟡 #1 Turf Inker / 塗りポイント No.1
 * ⚪ #2 Turf Inker / 塗りポイント No.1
 * 🟡 #1 Home-Base Inker / ホーム塗り No.1
 * ⚪ #2 Home-Base Inker / ホーム塗り No.2
 * 🟡 #1 Enemy-Base Inker / アウェイ塗り No.1
 * ⚪ #2 Enemy-Base Inker / アウェイ塗り No.2
-* ⚪ #1 Ink Consumer / インク消費量 No.1
+* ⚪ #1 Base Defender / ホーム防衛 No.1
+
+### Splat Zones
+* 🟡 #1 Splat Zone Guard / ?
+* ⚪ #2 Splat Zone Guard / ?
+* 🟡 #1 Splat Zone Inker / ?
+* ⚪ #2 Splat Zone Inker / ?
+* ? #1 Splat Zone Hero / ?
+
+### Tower Control
+* ? Record-Score Setter / ?
+* ? #1 Checkpoint Breaker / ?
+* 🟡 #1 Score Booster / ?
+* ⚪ #2 Score Booster / ?
+* ? #1 Tower Stopper / ?
+
+### Rainmaker
+* ? Record-Score Setter / ?
+* ? #1 Checkpoint Breaker / ?
+* ? #1 Rainmaker Carrier / ?
+* 🟡 #1 Score Booster / ?
+* ⚪ #2 Score Booster / ?
+* ? #1 Rainmaker Stopper / ?
+
+### Clam Blitz
+* 🟡 #1 Clam Carrier / ?
+* ⚪ #2 Clam Carrier / ?
+* 🟡 #1 Score Booster / ?
+* ⚪ #2 Score Booster / ?
+* ? #1 Clam Stopper / ?
 
 ### Specials
 * ⚪ #1 Big Bubbler User / グレートバリア No.1
+* ⚪ #1 Booyah Bomb User / ナイスダマ No.1
 * ⚪ #1 Crab Tank User / カニタンク No.1
+* ⚪ #1 Ink Storm User / アメフラシ No.1
+* ⚪ #1 Inkjet User / ジェットパック No.1
 * ⚪ #1 Ink Vac User / キューインキ No.1
 * ⚪ #1 Killer Wail 5.1 User / メガホンレーザー5.1ch No.1
+* ⚪ #1 Reefslider User / サメライド No.1
 * ⚪ #1 Tacticooler User / エナジースタンド No.1
-* ⚪ #1 Tenta Missiles User
+* ⚪ #1 Tenta Missiles User / マルチミサイル No.1
 * ⚪ #1 Triple Inkstrike User / トリプルトルネード No.1
-* ⚪ #1 Trizooka User
+* ⚪ #1 Trizooka User / ウルトラショット No.1
 * ⚪ #1 Ultra Stamp User / ウルトラハンコ No.1
 * ⚪ #1 Wave Breaker User / ホップソナー No.1
 * ⚪ #1 Zipcaster User / ショクワンダー No.1
 
-### CB, RM, TC
-
-#1 Score Booster
-
-### Clam Blitz
-
-#2 Clam Carrier
-
-### Splat Zones
-
-#1 Splat Zone Hero
-#1 Splat Zone Inker
-
-### Tower Control
-
-#1 Checkpoint Breaker
-Record-Score Setter
-
-### Rainmaker
-
-#1 Rainmaker Carrier
-#1 Score Booster
-
-
 ### Other
+* ⚪ #1 Ink Consumer / インク消費量 No.1
 * 🟡 #1 Super Jump Spot / 味方のジャンプ先 No.1
 * ⚪ #2 Super Jump Spot / 味方のジャンプ先 No.2
 * 🟡 #1 Popular Target / 注目された時間 No.1
 * ⚪ #2 Popular Target / 注目された時間 No.2
 * ⚪ #1 Damage Taker / 耐えたダメージ No.1
-* ⚪ #1 Base Defender / ホーム防衛 No.1
 * ⚪ #1 Ground Traveler / 移動距離 No.1

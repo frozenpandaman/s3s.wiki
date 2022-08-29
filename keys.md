@@ -16,6 +16,7 @@ https://stat.ink/api-info/stage3
 | Sturgeon Shipyard    | `chozame`, `shipyard`  |                |
 | Undertow Spillway    | `mategai`, `spillway`  |                |
 | Wahoo World          | `sumeshi`, `world`     |                |
+| Flounder Heights     |                        |                |
 
 ## Salmon Run stages
 

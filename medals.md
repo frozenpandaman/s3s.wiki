@@ -24,14 +24,14 @@
 * ? #1 Splat Zone Hero / ?
 
 ### Tower Control
-* ? Record-Score Setter / ?
+* 🟡 Record-Score Setter / ?
 * ? #1 Checkpoint Breaker / ?
 * 🟡 #1 Score Booster / ?
 * ⚪ #2 Score Booster / ?
 * ? #1 Tower Stopper / ?
 
 ### Rainmaker
-* ? Record-Score Setter / ?
+* 🟡 Record-Score Setter / ?
 * ? #1 Checkpoint Breaker / ?
 * ? #1 Rainmaker Carrier / ?
 * 🟡 #1 Score Booster / ?

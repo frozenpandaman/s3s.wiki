@@ -63,10 +63,10 @@
 * ⚪ #1 Zipcaster User / ショクワンダー No.1
 
 ### Other
-* ⚪ #1 Ink Consumer / インク消費量 No.1
 * 🟡 #1 Super Jump Spot / 味方のジャンプ先 No.1
 * ⚪ #2 Super Jump Spot / 味方のジャンプ先 No.2
 * 🟡 #1 Popular Target / 注目された時間 No.1
 * ⚪ #2 Popular Target / 注目された時間 No.2
+* ⚪ #1 Ink Consumer / インク消費量 No.1
 * ⚪ #1 Damage Taker / 耐えたダメージ No.1
 * ⚪ #1 Ground Traveler / 移動距離 No.1

@@ -17,33 +17,33 @@
 * ⚪ #1 Base Defender / ホーム防衛 No.1
 
 ### Splat Zones
-* 🟡 #1 Splat Zone Guard / ?
-* ⚪ #2 Splat Zone Guard / ?
-* 🟡 #1 Splat Zone Inker / ?
-* ⚪ #2 Splat Zone Inker / ?
-* ? #1 Splat Zone Hero / ?
+* 🟡 #1 Splat Zone Guard / ガチエリア前線キープ No.1
+* ⚪ #2 Splat Zone Guard / ガチエリア前線キープ No.2
+* 🟡 #1 Splat Zone Inker / ガチエリア塗り No.1
+* ⚪ #2 Splat Zone Inker / ガチエリア塗り No.2
+* (?) #1 Splat Zone Hero / ガチエリア関与 No.1
 
 ### Tower Control
-* 🟡 Record-Score Setter / ?
-* ? #1 Checkpoint Breaker / ?
-* 🟡 #1 Score Booster / ?
-* ⚪ #2 Score Booster / ?
-* ? #1 Tower Stopper / ?
+* 🟡 Record-Score Setter / ベストカウント更新
+* 🟡 #1 Score Booster / カウント進行 No.1
+* ⚪ #2 Score Booster / カウント進行 No.2
+* (?) #1 Checkpoint Breaker / カンモン突破 No.1
+* (?) #1 Tower Stopper / ガチヤグラブロック No.1
 
 ### Rainmaker
-* 🟡 Record-Score Setter / ?
-* ? #1 Checkpoint Breaker / ?
-* ? #1 Rainmaker Carrier / ?
-* 🟡 #1 Score Booster / ?
-* ⚪ #2 Score Booster / ?
-* ? #1 Rainmaker Stopper / ?
+* 🟡 Record-Score Setter / ベストカウント更新
+* 🟡 #1 Score Booster / カウント進行 No.1
+* ⚪ #2 Score Booster / カウント進行 No.2
+* (?) #1 Checkpoint Breaker / カンモン突破 No.1
+* (?) #1 Rainmaker Carrier / ガチホコ運んだ時間 No.1
+* (?) #1 Rainmaker Stopper / ガチホコブロック No.1
 
 ### Clam Blitz
-* 🟡 #1 Clam Carrier / ?
-* ⚪ #2 Clam Carrier / ?
-* 🟡 #1 Score Booster / ?
-* ⚪ #2 Score Booster / ?
-* ? #1 Clam Stopper / ?
+* 🟡 #1 Clam Carrier / ガチアサリ運んだ時間 No.1
+* ⚪ #2 Clam Carrier / ガチアサリ運んだ時間 No.2
+* 🟡 #1 Score Booster / カウント進行 No.1
+* ⚪ #2 Score Booster / カウント進行 No.1
+* (?) #1 Clam Stopper / ガチアサリブロック No.1
 
 ### Specials
 * ⚪ #1 Big Bubbler User / グレートバリア No.1

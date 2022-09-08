@@ -82,7 +82,7 @@ https://stat.ink/api-info/weapon3
 | Tenta Brella        | `campingshelter`   |                |
 | Undercover Brella   | `spygadget`        |                |
 | Tri-Stringer        | `tristringer`      |                |
-| REEF-LUX 450        |                    |                |
+| REEF-LUX 450        | `lact450`          |                |
 | Splatana Wiper      | `drivewiper`       |                |
 | Splatana Stamper    | `jimuwiper`        |                |
 

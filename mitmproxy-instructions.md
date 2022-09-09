@@ -26,11 +26,13 @@ The instructions on this page are only relevant if you are opting _out_ of autom
 
 5. Go to [http://mitm.it/](http://mitm.it/) on your phone and download & install the certificate for your device (only needs to be done once). On iOS 10.3 and above, you'll also need to navigate to Settings > General > About > Certificate Trust Settings, and turn on trust under "Enable full trust for root certificates." For more information, see the [certificates page](https://docs.mitmproxy.org/stable/concepts-certificates/#installing-the-mitmproxy-ca-certificate-manually) on the mitmproxy docs website.
 
-6. Open the Nintendo Switch Online app ([Android](https://play.google.com/store/apps/details?id=com.nintendo.znca), [iOS](https://apps.apple.com/us/app/nintendo-switch-online/id1234806557) on your phone, log in if you have not done so previously, and click on Splatoon 3 under Game-Specific Services.
+6. Open the Nintendo Switch Online app ([Android](https://play.google.com/store/apps/details?id=com.nintendo.znca), [iOS](https://apps.apple.com/us/app/nintendo-switch-online/id1234806557)) on your phone, log in if you have not done so previously, and click on Splatoon 3 under Game-Specific Services.
 
-7. In the mitmweb tab that opened before, look for any line that begins with `https://api.lp1.av5ja.srv.nintendo.net/`. Grab the cookie value from the Request tab (in the format `iksm_session=xxxxx` where `xxxxx` is your cookie). Copy and paste this into the script when prompted.
+7. In the mitmweb tab that opened before, look for the line ending in `/Game/GetWebServiceToken` and select it. In the Response tab, the value listed under `"result"` > `"accessToken"` is your gtoken.
 
-8. Return your phone's Wi-Fi settings back to normal, i.e. set Proxy back to "None".
+8. Select the line `https://api.lp1.av5ja.srv.nintendo.net/api/bullet_tokens`. In the Response tab, the value listed under `"bulletToken"` is your bulletToken. Copy-paste these two tokens into the script when prompted.
+
+9. Return your phone's Wi-Fi settings back to normal, i.e. set Proxy back to "None".
 
 ---
 
@@ -46,8 +48,4 @@ The instructions on this page are only relevant if you are opting _out_ of autom
 
 4. If necessary, follow the steps at https://httptoolkit.tech/blog/chrome-android-certificate-transparency/#how-to-fix-it. Logging into your Nintendo account in the NSO app before enabling the proxy rather than after may help you avoid needing to do this step.
 
-5. Follow steps 6 & 7 above.
-
----
-
-Alternatively, you can use [nsotokengen](https://github.com/clovervidia/nsotokengen) with an Android-x86 virtual machine as a drop-in replacement for the imink API calls in `iksm.py`, as a way to automatically and locally generate `iksm_session` cookies.
+5. Follow steps 6–8 above.

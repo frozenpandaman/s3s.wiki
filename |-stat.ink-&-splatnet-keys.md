@@ -20,9 +20,11 @@ https://stat.ink/api-info/stage3
 
 ## Salmon Run stages
 
-| English name    | stat.ink key | SplatNet 3 key |
-| --------------- | ------------ | -------------- |
-| Sockeye Station |              |                |
+| English name            | stat.ink key | SplatNet 3 key |
+| ----------------------- | ------------ | -------------- |
+| Gone Fission Hydroplant |              |                |
+| Sockeye Station         |              |                |
+| Spawning Grounds        |              |                |
 
 ## Main weapons
 

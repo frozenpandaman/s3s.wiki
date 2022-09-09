@@ -126,8 +126,8 @@ https://stat.ink/api-info/weapon3
 
 ## Gear
 
-* https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/USen.json#L63-L239
-* https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/JPja.json#L63-L239
+* https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/USen.json#L63-L239 ([ja](https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/JPja.json#L63-L239))
+* https://twitter.com/LeanYoshi/status/1567772209627762688
 * https://splatoonwiki.org/wiki/Splatoon_3#Player_customization
 
 ## Splatfest ranks

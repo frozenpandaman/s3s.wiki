@@ -21,15 +21,17 @@ https://stat.ink/api-info/stage3
 
 | English name            | stat.ink key | SplatNet 3 key (Base64 encoded) |
 | ----------------------- | ------------ | ------------------------------- |
-| Gone Fission Hydroplant |              |                                 |
 | Sockeye Station         |              | `CoopStage-2`                   |
+| Gone Fission Hydroplant |              | `CoopStage-7`                   |
 | Spawning Grounds        |              |                                 |
 
 ## Weapons
 
 https://stat.ink/api-info/weapon3
 
-SplatNet 3 key is the same as in https://github.com/frozenpandaman/splatnet2statink/blob/master/dbs.py with `Weapon-` prepended & Base64 encoded, e.g. Octobrush (`hokusai`) is `Weapon-1110`
+SplatNet 3 key is the same as in [splatnet2statink/dbs.py](https://github.com/frozenpandaman/splatnet2statink/blob/master/dbs.py) with `Weapon-` prepended & Base64 encoded, e.g. Octobrush (`hokusai`) is `Weapon-1110`
+
+New weapons: `tristringer` = `7010`; `lact450` = `7020`; `jimuwiper` = `8000 `; `drivewiper` = `8010`
 
 | English name        | stat.ink key       |
 | ------------------- | ------------------ |

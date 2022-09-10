@@ -10,7 +10,7 @@ https://stat.ink/api-info/stage3
 | Inkblot Art Academy  | `amabi`, `academy`     |                |
 | Mahi-Mahi Resort     | `mahimahi`, `resort`   |                |
 | MakoMart             | `zatou`, `mart`        |                |
-| Mincemeat Metalworks | `namero`, `metalworks` |                |
+| Mincemeat Metalworks | `namero`, `metalworks` | `VnNTdGFnZS02` |
 | Museum d'Alfonsino   | `kinmedai`, `museum`   |                |
 | Scorch Gorge         | `yunohana`, `gorge`    |                |
 | Sturgeon Shipyard    | `chozame`, `shipyard`  |                |

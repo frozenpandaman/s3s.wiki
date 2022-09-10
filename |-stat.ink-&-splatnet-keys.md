@@ -2,21 +2,20 @@
 
 https://stat.ink/api-info/stage3
 
-| English name         | stat.ink key           | SplatNet 3 key |
-| -------------------- | ---------------------- | -------------- |
-| Eeltail Alley        | `gonzui`, `alley`      |                |
-| Hagglefish Market    | `yagara`, `market`     |                |
-| Hammerhead Bridge    | `masaba`, `bridge`     |                |
-| Inkblot Art Academy  | `amabi`, `academy`     |                |
-| Mahi-Mahi Resort     | `mahimahi`, `resort`   |                |
-| MakoMart             | `zatou`, `mart`        |                |
-| Mincemeat Metalworks | `namero`, `metalworks` | `VnNTdGFnZS02` |
-| Museum d'Alfonsino   | `kinmedai`, `museum`   |                |
-| Scorch Gorge         | `yunohana`, `gorge`    |                |
-| Sturgeon Shipyard    | `chozame`, `shipyard`  |                |
-| Undertow Spillway    | `mategai`, `spillway`  |                |
-| Wahoo World          | `sumeshi`, `world`     |                |
-| Flounder Heights     |                        |                |
+| English name         | stat.ink key           | SplatNet 3 key (base64 encoded) |
+| -------------------- | ---------------------- | ------------------------------- |
+| Eeltail Alley        | `gonzui`, `alley`      |                                 |
+| Hagglefish Market    | `yagara`, `market`     |                                 |
+| Hammerhead Bridge    | `masaba`, `bridge`     |                                 |
+| Inkblot Art Academy  | `amabi`, `academy`     |                                 |
+| Mahi-Mahi Resort     | `mahimahi`, `resort`   |                                 |
+| MakoMart             | `zatou`, `mart`        | `VsStage-15`                    |
+| Mincemeat Metalworks | `namero`, `metalworks` | `VsStage-6`                     |
+| Museum d'Alfonsino   | `kinmedai`, `museum`   |                                 |
+| Scorch Gorge         | `yunohana`, `gorge`    |                                 |
+| Sturgeon Shipyard    | `chozame`, `shipyard`  |                                 |
+| Undertow Spillway    | `mategai`, `spillway`  |                                 |
+| Wahoo World          | `sumeshi`, `world`     | `VsStage-16`                    |
 
 ## Salmon Run stages
 

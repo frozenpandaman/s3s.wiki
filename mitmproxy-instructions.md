@@ -1,4 +1,4 @@
-The following method can be used to intercept your phone's web traffic and grab your `gtoken` and `bulletToken`, both needed to access SplatNet 3, from the app. Due to Android 7.0 and above not allowing [custom certificates to be used for apps](https://android-developers.googleblog.com/2016/07/changes-to-trusted-certificate.html), these instructions only work on:
+The following method can be used to intercept your phone's web traffic and grab your `gtoken` (aka `GameWebToken`) and `bulletToken`, both needed to access SplatNet 3, from the app. Due to Android 7.0 and above not allowing [custom certificates to be used for apps](https://android-developers.googleblog.com/2016/07/changes-to-trusted-certificate.html), these instructions only work on:
 
  - iOS devices
  - Unrooted devices running Android 6.0 (Marshmallow) or 5.1.1 (Lollipop)

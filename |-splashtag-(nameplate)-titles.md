@@ -1,5 +1,3 @@
-## Titles
-
 | First part (en)      | First part (ja) |
 |----------------------|-----------------|
 | 10-Tentacled         | １０本足の           |

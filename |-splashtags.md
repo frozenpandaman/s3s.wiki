@@ -302,7 +302,3 @@
 | Youngster                | 赤ちゃん             |
 | Youth                    | 若者               |
 | Zipcaster User           | ショクワンダー使い        |
-
-## Banners
-![image](https://user-images.githubusercontent.com/7245874/186597459-fa6d661f-9f49-48ae-8ad4-ba4822e57b3b.png)
-![image](https://user-images.githubusercontent.com/7245874/189268033-9dff1702-8c1b-4f72-a066-b74112643b53.jpg)

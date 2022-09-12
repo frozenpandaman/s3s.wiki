@@ -21,9 +21,9 @@ https://stat.ink/api-info/stage3
 
 | English name            | stat.ink key | SplatNet 3 key (Base64 encoded) |
 | ----------------------- | ------------ | ------------------------------- |
+| Spawning Grounds        |              | `CoopStage-1`                   |
 | Sockeye Station         |              | `CoopStage-2`                   |
 | Gone Fission Hydroplant |              | `CoopStage-7`                   |
-| Spawning Grounds        |              |                                 |
 
 ## Weapons
 

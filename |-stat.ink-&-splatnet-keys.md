@@ -107,9 +107,8 @@ New weapons: `tristringer` = `7010`; `lact450` = `7020`; `jimuwiper` = `8000 `; 
 
 ## Gear
 
-* https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/USen.json#L63-L239 ([ja](https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/JPja.json#L63-L239))
-* https://twitter.com/LeanYoshi/status/1567772209627762688
-* https://splatoonwiki.org/wiki/Splatoon_3#Player_customization
+* https://splatoonwiki.org/wiki/Checklist_of_gear_in_Splatoon_3
+* https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/USen.json#L1852-L2161 ([ja](https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/JPja.json#L1852-L2161))
 
 ## Splatfest ranks
 

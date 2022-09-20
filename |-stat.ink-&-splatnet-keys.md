@@ -2,122 +2,125 @@
 
 https://stat.ink/api-info/stage3
 
-| English name         | stat.ink key           | SplatNet 3 key (Base64 encoded) |
-| -------------------- | ---------------------- | ------------------------------- |
-| Scorch Gorge         | `yunohana`, `gorge`    | `VsStage-1`                     |
-| Eeltail Alley        | `gonzui`, `alley`      | `VsStage-2`                     |
-| Hagglefish Market    | `yagara`, `market`     | `VsStage-3`                     |
-| Undertow Spillway    | `mategai`, `spillway`  | `VsStage-4`                     |
-| Mincemeat Metalworks | `namero`, `metalworks` | `VsStage-6`                     |
-| Hammerhead Bridge    | `masaba`, `bridge`     | `VsStage-10`                    |
-| Museum d'Alfonsino   | `kinmedai`, `museum`   | `VsStage-11`                    |
-| Mahi-Mahi Resort     | `mahimahi`, `resort`   | `VsStage-12`                    |
-| Inkblot Art Academy  | `amabi`, `academy`     | `VsStage-13`                    |
-| Sturgeon Shipyard    | `chozame`, `shipyard`  | `VsStage-14`                    |
-| MakoMart             | `zatou`, `mart`        | `VsStage-15`                    |
-| Wahoo World          | `sumeshi`, `world`     | `VsStage-16`                    |
+*Prefixed with `VsStage-` and encoded in Base64
+
+| English name         | stat.ink key           | SplatNet 3 key* |
+| -------------------- | ---------------------- | --------------- |
+| Scorch Gorge         | `yunohana`, `gorge`    | `1`             |
+| Eeltail Alley        | `gonzui`, `alley`      | `2`             |
+| Hagglefish Market    | `yagara`, `market`     | `3`             |
+| Undertow Spillway    | `mategai`, `spillway`  | `4`             |
+| Mincemeat Metalworks | `namero`, `metalworks` | `6`             |
+| Hammerhead Bridge    | `masaba`, `bridge`     | `10`            |
+| Museum d'Alfonsino   | `kinmedai`, `museum`   | `11`            |
+| Mahi-Mahi Resort     | `mahimahi`, `resort`   | `12`            |
+| Inkblot Art Academy  | `amabi`, `academy`     | `13`            |
+| Sturgeon Shipyard    | `chozame`, `shipyard`  | `14`            |
+| MakoMart             | `zatou`, `mart`        | `15`            |
+| Wahoo World          | `sumeshi`, `world`     | `16`            |
 
 ## Salmon Run stages
 
-| English name            | stat.ink key | SplatNet 3 key (Base64 encoded) |
-| ----------------------- | ------------ | ------------------------------- |
-| Spawning Grounds        |              | `CoopStage-1`                   |
-| Sockeye Station         |              | `CoopStage-2`                   |
-| Gone Fission Hydroplant |              | `CoopStage-7`                   |
+*Prefixed with `CoopStage-` and encoded in Base64
+
+| English name            | stat.ink key | SplatNet 3 key* |
+| ----------------------- | ------------ | --------------- |
+| Spawning Grounds        |              | `1`             |
+| Sockeye Station         |              | `2`             |
+| Gone Fission Hydroplant |              | `7`             |
 
 ## Weapons
 
 https://stat.ink/api-info/weapon3
 
-SplatNet 3 key is the same as in [splatnet2statink/dbs.py](https://github.com/frozenpandaman/splatnet2statink/blob/master/dbs.py) with `Weapon-` prepended & Base64 encoded, e.g. Octobrush (`hokusai`) is `Weapon-1110`
+*Prefixed with `Weapon-` and encoded in Base64. For returning weapons, same as in [splatnet2statink/dbs.py](https://github.com/frozenpandaman/splatnet2statink/blob/master/dbs.py)
 
-New weapons: `tristringer` = `7010`; `lact450` = `7020`; `jimuwiper` = `8000 `; `drivewiper` = `8010`
+| English name        | stat.ink key       | SplatNet 3 key* |
+| ------------------- | ------------------ | --------------- |
+| Sploosh-o-matic     | `bold`             | `0`             |
+| Splattershot Jr.    | `wakaba`           | `10`            |
+| Splash-o-matic      | `sharp`            | `20`            |
+| Aerospray MG        | `promodeler_mg`    | `30`            |
+| Splattershot        | `sshooter`         | `40`            |
+| .52 Gal             | `52gal`            | `50`            |
+| Splattershot Pro    | `prime`            | `70`            |
+| N-ZAP '85           | `nzap85`           | `60`            |
+| .96 Gal             | `96gal`            | `80`            |
+| Jet Squelcher       | `jetsweeper`       | `90`            |
+| Luna Blaster        | `nova`             | `200`           |
+| Blaster             | `hotblaster`       | `210`           |
+| Range Blaster       | `longblaster`      | `220`           |
+| Clash Blaster       | `clashblaster`     | `230`           |
+| Rapid Blaster       | `rapid`            | `240`           |
+| Rapid Blaster Pro   | `rapid_elite`      | `250`           |
+| L-3 Nozzlenose      | `l3reelgun`        | `300`           |
+| H-3 Nozzlenose      | `h3reelgun`        | `310`           |
+| Squeezer            | `bottlegeyser`     | `400`           |
+| Carbon Roller       | `carbon`           | `1000`          |
+| Splat Roller        | `splatroller`      | `1010`          |
+| Dynamo Roller       | `dynamo`           | `1020`          |
+| Flingza Roller      | `variableroller`   | `1030`          |
+| Inkbrush            | `pablo`            | `1100`          |
+| Octobrush           | `hokusai`          | `1110`          |
+| Classic Squiffer    | `squiclean_a`      | `2000`          |
+| Splat Charger       | `splatcharger`     | `2010`          |
+| Splatterscope       | `splatscope`       | `2020`          |
+| E-liter 4K          | `liter4k`          | `2030`          |
+| E-liter 4K Scope    | `liter4k_scope`    | `2040`          |
+| Bamboozler 14 Mk I  | `bamboo14mk1`      | `2050`          |
+| Goo Tuber           | `soytuber`         | `2060`          |
+| Slosher             | `bucketslosher`    | `3000`          |
+| Tri-Slosher         | `hissen`           | `3010`          |
+| Sloshing Machine    | `screwslosher`     | `3020`          |
+| Bloblobber          | `furo`             | `3030`          |
+| Explosher           | `explosher`        | `3040`          |
+| Mini Splatling      | `splatspinner`     | `4000`          |
+| Heavy Splatling     | `barrelspinner`    | `4010`          |
+| Hydra Splatling     | `hydra`            | `4020`          |
+| Ballpoint Splatling | `kugelschreiber`   | `4030`          |
+| Nautilus 47         | `nautilus47`       | `4040`          |
+| Dapple Dualies      | `sputtery`         | `5000`          |
+| Splat Dualies       | `maneuver`         | `5010`          |
+| Glooga Dualies      | `kelvin525`        | `5020`          |
+| Dualie Squelchers   | `dualsweeper`      | `5030`          |
+| Dark Tetra Dualies  | `quadhopper_black` | `5040`          |
+| Splat Brella        | `parashelter`      | `6000`          |
+| Tenta Brella        | `campingshelter`   | `6010`          |
+| Undercover Brella   | `spygadget`        | `6020`          |
+| Tri-Stringer        | `tristringer`      | `7010`          |
+| REEF-LUX 450        | `lact450`          | `7020`          |
+| Splatana Wiper      | `drivewiper`       | `8000`          |
+| Splatana Stamper    | `jimuwiper`        | `8010`          |
 
-| English name        | stat.ink key       |
-| ------------------- | ------------------ |
-| Sploosh-o-matic     | `bold`             |
-| Splash-o-matic      | `sharp`            |
-| Splattershot Jr.    | `wakaba`           |
-| Splattershot        | `sshooter`         |
-| Splattershot Pro    | `prime`            |
-| Aerospray MG        | `promodeler_mg`    |
-| .52 Gal             | `52gal`            |
-| .96 Gal             | `96gal`            |
-| N-ZAP '85           | `nzap85`           |
-| Jet Squelcher       | `jetsweeper`       |
-| Luna Blaster        | `nova`             |
-| Blaster             | `hotblaster`       |
-| Range Blaster       | `longblaster`      |
-| Clash Blaster       | `clashblaster`     |
-| Rapid Blaster       | `rapid`            |
-| Rapid Blaster Pro   | `rapid_elite`      |
-| L-3 Nozzlenose      | `l3reelgun`        |
-| H-3 Nozzlenose      | `h3reelgun`        |
-| Squeezer            | `bottlegeyser`     |
-| Splat Roller        | `splatroller`      |
-| Carbon Roller       | `carbon`           |
-| Dynamo Roller       | `dynamo`           |
-| Gold Dynamo Roller  | `dynamo_tesla`     |
-| Flingza Roller      | `variableroller`   |
-| Inkbrush            | `pablo`            |
-| Octobrush           | `hokusai`          |
-| Splat Charger       | `splatcharger`     |
-| Splatterscope       | `splatscope`       |
-| E-liter 4K          | `liter4k`          |
-| E-liter 4K Scope    | `liter4k_scope`    |
-| Classic Squiffer    | `squiclean_a`      |
-| Bamboozler 14 Mk I  | `bamboo14mk1`      |
-| Goo Tuber           | `soytuber`         |
-| Slosher             | `bucketslosher`    |
-| Tri-Slosher         | `hissen`           |
-| Sloshing Machine    | `screwslosher`     |
-| Bloblobber          | `furo`             |
-| Explosher           | `explosher`        |
-| Mini Splatling      | `splatspinner`     |
-| Heavy Splatling     | `barrelspinner`    |
-| Hydra Splatling     | `hydra`            |
-| Ballpoint Splatling | `kugelschreiber`   |
-| Nautilus 47         | `nautilus47`       |
-| Dapple Dualies      | `sputtery`         |
-| Splat Dualies       | `maneuver`         |
-| Glooga Dualies      | `kelvin525`        |
-| Dualie Squelchers   | `dualsweeper`      |
-| Dark Tetra Dualies  | `quadhopper_black` |
-| Splat Brella        | `parashelter`      |
-| Tenta Brella        | `campingshelter`   |
-| Undercover Brella   | `spygadget`        |
-| Tri-Stringer        | `tristringer`      |
-| REEF-LUX 450        | `lact450`          |
-| Splatana Wiper      | `drivewiper`       |
-| Splatana Stamper    | `jimuwiper`        |
 
 ## Salmon Run ranks
 
-| English name             | SplatNet 3 key (Base64 encoded) |
-| ------------------------ | ------------------------------- |
-| Apprentice               | `CoopGrade-0`                   |
-| Part-Timer               | `CoopGrade-1`                   |
-| Go-Getter                | `CoopGrade-2`                   |
-| Overachiever             | `CoopGrade-3`                   |
-| Profreshional Part-Timer | `CoopGrade-4`                   |
-| Profreshional +1         | `CoopGrade-5`                   |
-| Profreshional +2         | `CoopGrade-6`                   |
-| Profreshional +3         | `CoopGrade-7`                   |
-| Eggsecutive VP           | `CoopGrade-8`                   |
+*Prefixed with `CoopGrade-` and encoded in Base64
+
+| English name             | SplatNet 3 key* |
+| ------------------------ | --------------- |
+| Apprentice               | `0`             |
+| Part-Timer               | `1`             |
+| Go-Getter                | `2`             |
+| Overachiever             | `3`             |
+| Profreshional Part-Timer | `4`             |
+| Profreshional +1         | `5`             |
+| Profreshional +2         | `6`             |
+| Profreshional +3         | `7`             |
+| Eggsecutive VP           | `8`             |
+
+## Splatfest ranks
+
+| English name         | SplatNet 3 key |
+| -------------------- | -------------- |
+| ___ Fan              |                |
+| ___ Fiend            |                |
+| ___ Defender         |                |
+| ___ Champion         |                |
+|  ___ Ruler           |                |
+|  ___ Ruler +1 (etc…) |                |
 
 ## Gear
 
 * https://splatoonwiki.org/wiki/Checklist_of_gear_in_Splatoon_3
 * https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/USen.json#L1852-L2161 ([ja](https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/JPja.json#L1852-L2161))
-
-## Splatfest ranks
-
-* ___ Fan / ふつうの___派
-* ___ Fiend / まことの___派
-* ___ Defender / スーパー___派
-* ___ Champion / カリスマ___派
-* ___ Ruler / えいえんの___派
-
-## Profile colors, lockers, etc. (?)
-
-...

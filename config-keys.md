@@ -4,5 +4,6 @@ If you'd like to request support for a feature that can be enabled/disabled with
 
 ### Supported keys
 
-* `ignore_private`: Ignores all private battle results and does not upload them to stat.ink. To enable, set to `true`.
-* `app_user_agent`: Overrides the default user agent used in SplatNet requests. Should specify a mobile web browser.
+* `ignore_private` (since v0.0.1): Ignores all Private Battle results and does not upload them to stat.ink. To enable, set to `true`.
+* `app_user_agent` (since v0.0.1): Overrides the default user agent used in SplatNet 3 requests. Should specify a mobile web browser's User-Agent string.
+* `force_uploads` (since v0.1.4): Force (re)uploading of battles from a file (`-i` flag) that may have been already uploaded previously (normally would be skipped despite a change in UUID calculation). To enable, set to `true`.

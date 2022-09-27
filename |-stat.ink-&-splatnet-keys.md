@@ -109,17 +109,6 @@ https://stat.ink/api-info/weapon3
 | Profreshional +3         | `7`             |
 | Eggsecutive VP           | `8`             |
 
-## Splatfest ranks
-
-| English name         | SplatNet 3 key |
-| -------------------- | -------------- |
-| ___ Fan              |                |
-| ___ Fiend            |                |
-| ___ Defender         |                |
-| ___ Champion         |                |
-|  ___ Ruler           |                |
-|  ___ Ruler +1 (etc…) |                |
-
 ## Gear
 
 * https://splatoonwiki.org/wiki/Checklist_of_gear_in_Splatoon_3

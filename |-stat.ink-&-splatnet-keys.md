@@ -92,6 +92,9 @@ https://stat.ink/api-info/weapon3
 | Splatana Wiper      | `drivewiper`       | `8000`          |
 | Splatana Stamper    | `jimuwiper`        | `8010`          |
 
+| English name        | stat.ink key       | SplatNet 3 key* |
+| ------------------- | ------------------ | --------------- |
+| Grizzco Blaster     |                    | `20900 `        |
 
 ## Salmon Run ranks
 

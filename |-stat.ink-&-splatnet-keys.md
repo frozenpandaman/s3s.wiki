@@ -94,7 +94,11 @@ https://stat.ink/api-info/weapon3
 
 | English name        | stat.ink key       | SplatNet 3 key* |
 | ------------------- | ------------------ | --------------- |
-| Grizzco Blaster     |                    | `20900 `        |
+| Grizzco Blaster     |                    | `20900`         |
+| Grizzco Charger     |                    | `22900`         |
+| Grizzco Brella      |                    | `26900`         |
+| Grizzco Stringer    | `kuma_stringer`    | `27900`         |
+| Grizzco Slosher     |                    | `23900`         | 
 
 ## Salmon Run ranks
 

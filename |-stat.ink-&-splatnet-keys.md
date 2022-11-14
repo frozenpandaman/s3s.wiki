@@ -116,6 +116,42 @@ https://stat.ink/api-info/weapon3
 | Profreshional +3         | `7`             |
 | Eggsecutive VP           | `8`             |
 
+## Abilities
+
+https://stat.ink/api-info/ability3
+
+| English name      | stat.ink key        | Splatnet 3 URL hash                                                |
+| ----------------- | ------------------- | ------------------------------------------------------------------ |
+| Ink Saver (Main)  | `ink_saver_main`    | `5c98cc37d2ce56291a7e430459dc9c44d53ca98b8426c5192f4a53e6dd6e4293` |
+| Ink Saver (Sub)   | `ink_saver_sub`     | `11293d8fe7cfb82d55629c058a447f67968fc449fd52e7dd53f7f162fa4672e3` |
+| Ink Recovery Up   | `ink_recovery_up`   | `29b845ea895b931bfaf895e0161aeb47166cbf05f94f04601769c885d019073b` |
+| Run Speed Up      | `run_speed_up`      | `3b6c56c57a6d8024f9c7d6e259ffa2e2be4bdf958653b834e524ffcbf1e6808e` |
+| Swim Speed Up     | `swim_speed_up`     | `087ffffe40c28a40a39dc4a577c235f4cc375540c79dfa8ede1d8b63a063f261` |
+| Special Charge Up | `special_charge_up` | `e8668a2af7259be74814a9e453528a3e9773435a34177617a45bbf79ad0feb17` |
+| Special Saver     | `special_saver`     | `e3154ab67494df2793b72eabf912104c21fbca71e540230597222e766756b3e4` |
+| Special Power Up  | `special_power_up`  | `fba267bd56f536253a6bcce1e919d8a48c2b793c1b554ac968af8d2068b22cab` |
+| Quick Respawn     | `quick_respawn`     | `aaa9b7e95a61bfd869aaa9beb836c74f9b8d4e5d4186768a27d6e443c64f33ce` |
+| Quick Super Jump  | `quick_super_jump`  | `138820ed46d68bdf2d7a21fb3f74621d8fc8c2a7cb6abe8d7c1a3d7c465108a7` |
+| Sub Power Up      | `sub_power_up`      | `9df9825e470e00727aa1009c4418cf0ace58e1e529dab9a7c1787309bb25f327` |
+| Ink Resistance Up | `ink_resistance_up` | `db36f7e89194ed642f53465abfa449669031a66d7538135c703d3f7d41f99c0d` |
+| Sub Resistance Up | `sub_resistance_up` | `664489b24e668ef1937bfc9a80a8cf9cf4927b1e16481fa48e7faee42122996d` |
+| Intensify Action  | `intensify_action`  | `1a0c78a1714c5abababd7ffcba258c723fefade1f92684aa5f0ff7784cc467d0` |
+| Opening Gambit    | `opening_gambit`    | `85d97cd3d5890b80e020a554167e69b5acfa86e96d6e075b5776e6a8562d3d4a` |
+| Last-Ditch Effort | `last_ditch_effort` | `d514787f65831c5121f68b8d96338412a0d261e39e522638488b24895e97eb88` |
+| Tenacity          | `tenacity`          | `aa5b599075c3c1d27eff696aeded9f1e1ddf7ae3d720268e520b260db5600d60` |
+| Comeback          | `comeback`          | `748c101d23261aee8404c573a947ffc7e116a8da588c7371c40c4f2af6a05a19` |
+| Ninja Squid       | `ninja_squid`       | `2c0ef71abfb3efe0e67ab981fc9cd46efddcaf93e6e20da96980079f8509d05d` |
+| Haunt             | `haunt`             | `de15cad48e5f23d147449c70ee4e2973118959a1a115401561e90fc65b53311b` |
+| Thermal Ink       | `thermal_ink`       | `56816a7181e663b5fedce6315eb0ad538e0aadc257b46a630fcfcc4a16155941` |
+| Respawn Punisher  | `respawn_punisher`  | `de0d92f7dfed6c76772653d6858e7b67dd1c83be31bd2324c7939105180f5b71` |
+| Ability Doubler   | `ability_doubler`   | `0d6607b6334e1e84279e482c1b54659e31d30486ef0576156ee0974d8d569dbc` |
+| Stealth Jump      | `stealth_jump`      | `f9c21eacf6dbc1d06edbe498962f8ed766ab43cb1d63806f3731bf57411ae7b6` |
+| Object Shredder   | `object_shredder`   | `9d982dc1a7a8a427d74df0edcebcc13383c325c96e75af17b9cdb6f4e8dafb24` |
+| Drop Roller       | `drop_roller`       | `18f03a68ee64da0a2e4e40d6fc19de2e9af3569bb6762551037fd22cf07b7d2d` |
+| ?                 | `locked`            | `dc937b59892604f5a86ac96936cd7ff09e25f18ae6b758e8014a24c7fa039e91` |
+| -                 | null                | N/A                                                                |
+
+
 ## Gear
 
 * https://splatoonwiki.org/wiki/Checklist_of_gear_in_Splatoon_3

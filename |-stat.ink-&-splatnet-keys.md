@@ -148,7 +148,7 @@ https://stat.ink/api-info/ability3
 | Stealth Jump      | `stealth_jump`      | `f9c21eacf6dbc1d06edbe498962f8ed766ab43cb1d63806f3731bf57411ae7b6` |
 | Object Shredder   | `object_shredder`   | `9d982dc1a7a8a427d74df0edcebcc13383c325c96e75af17b9cdb6f4e8dafb24` |
 | Drop Roller       | `drop_roller`       | `18f03a68ee64da0a2e4e40d6fc19de2e9af3569bb6762551037fd22cf07b7d2d` |
-| ?                 | null                | `dc937b59892604f5a86ac96936cd7ff09e25f18ae6b758e8014a24c7fa039e91` |
+| ? (Locked)        | null                | `dc937b59892604f5a86ac96936cd7ff09e25f18ae6b758e8014a24c7fa039e91` |
 
 
 ## Gear

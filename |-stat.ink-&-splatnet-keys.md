@@ -154,4 +154,4 @@ https://stat.ink/api-info/ability3
 ## Gear
 
 * https://splatoonwiki.org/wiki/Checklist_of_gear_in_Splatoon_3
-* https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/USen.json#L1852-L2161 ([ja](https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/JPja.json#L1852-L2161))
+* https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/USen.json#L1852-L2170 ([ja](https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/JPja.json#L1852-L2170))

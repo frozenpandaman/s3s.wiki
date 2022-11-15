@@ -19,16 +19,6 @@ https://stat.ink/api-info/stage3
 | MakoMart             | `zatou`, `mart`        | `15`            |
 | Wahoo World          | `sumeshi`, `world`     | `16`            |
 
-## Salmon Run stages
-
-*Prefixed with `CoopStage-` and encoded in Base64
-
-| English name            | stat.ink key | SplatNet 3 key* |
-| ----------------------- | ------------ | --------------- |
-| Spawning Grounds        |              | `1`             |
-| Sockeye Station         |              | `2`             |
-| Gone Fission Hydroplant |              | `7`             |
-
 ## Weapons
 
 https://stat.ink/api-info/weapon3
@@ -100,7 +90,19 @@ https://stat.ink/api-info/weapon3
 | Grizzco Stringer    | `kuma_stringer`    | `27900`         |
 | Grizzco Slosher     |                    | `23900`         | 
 
-## Salmon Run ranks
+## Salmon Run
+
+### Stages
+
+*Prefixed with `CoopStage-` and encoded in Base64
+
+| English name            | stat.ink key | SplatNet 3 key* |
+| ----------------------- | ------------ | --------------- |
+| Spawning Grounds        | `dam`        | `1`             |
+| Sockeye Station         | `aramaki`    | `2`             |
+| Gone Fission Hydroplant | `meuniere`   | `7`             |
+
+### Ranks
 
 *Prefixed with `CoopGrade-` and encoded in Base64
 
@@ -149,7 +151,6 @@ https://stat.ink/api-info/ability3
 | Object Shredder   | `object_shredder`   | `9d982dc1a7a8a427d74df0edcebcc13383c325c96e75af17b9cdb6f4e8dafb24` |
 | Drop Roller       | `drop_roller`       | `18f03a68ee64da0a2e4e40d6fc19de2e9af3569bb6762551037fd22cf07b7d2d` |
 | ? (Locked)        | null                | `dc937b59892604f5a86ac96936cd7ff09e25f18ae6b758e8014a24c7fa039e91` |
-
 
 ## Gear
 

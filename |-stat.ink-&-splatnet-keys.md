@@ -118,6 +118,14 @@ https://stat.ink/api-info/weapon3
 | Profreshional +3         | `7`             |
 | Eggsecutive VP           | `8`             |
 
+### King Salmonids
+
+*Prefixed with `CoopEnemy-` and encoded in Base64
+
+| English name | stat.ink key | SplatNet 3 key* |
+| ------------ | ------------ | --------------- |
+| Cohozuna     | `yokozuna`   | `23`            |
+
 ## Abilities
 
 https://stat.ink/api-info/ability3

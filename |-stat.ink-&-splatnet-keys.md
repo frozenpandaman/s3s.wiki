@@ -118,13 +118,32 @@ https://stat.ink/api-info/weapon3
 | Profreshional +3         | `7`             |
 | Eggsecutive VP           | `8`             |
 
-### King Salmonids
+### Bosses & Kings
+
+https://stat.ink/api-info/boss-salmonid3
 
 *Prefixed with `CoopEnemy-` and encoded in Base64
 
+| English name    | stat.ink key | SplatNet 3 key* |
+| --------------- | ------------ | --------------- |
+| Steelhead       | `bakudan`      | `4`  |
+| Flyfish         | `katapad`      | `5`  |
+| Scrapper        | `teppan`       | `6`  |
+| Steel Eel       | `hebi`         | `7`  |
+| Stinger         | `tower`        | `8`  |
+| Maws            | `mogura`       | `9`  |
+| Drizzler        | `koumori`      | `10` |
+| Fish Stick      | `hashira`      | `11` |
+| Flipper-Flopper | `diver`        | `12` |
+| Big Shot        | `tekkyu`       | `13` |
+| Slammin' Lid    | `nabebuta`     | `14` |
+| Goldie          | `kin_shake`    | `15` |
+| Griller         | `grill`        | `17` |
+| Mudmouth        | `doro_shake`   | `20` |
+
 | English name | stat.ink key | SplatNet 3 key* |
 | ------------ | ------------ | --------------- |
-| Cohozuna     | `yokozuna`   | `23`            |
+| Cohozuna     | `yokozuna`     | `23` |
 
 ## Abilities
 

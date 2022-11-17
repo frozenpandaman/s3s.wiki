@@ -124,26 +124,43 @@ https://stat.ink/api-info/boss-salmonid3
 
 *Prefixed with `CoopEnemy-` and encoded in Base64
 
-| English name    | stat.ink key | SplatNet 3 key* |
-| --------------- | ------------ | --------------- |
-| Steelhead       | `bakudan`      | `4`  |
-| Flyfish         | `katapad`      | `5`  |
-| Scrapper        | `teppan`       | `6`  |
-| Steel Eel       | `hebi`         | `7`  |
-| Stinger         | `tower`        | `8`  |
-| Maws            | `mogura`       | `9`  |
-| Drizzler        | `koumori`      | `10` |
-| Fish Stick      | `hashira`      | `11` |
-| Flipper-Flopper | `diver`        | `12` |
-| Big Shot        | `tekkyu`       | `13` |
-| Slammin' Lid    | `nabebuta`     | `14` |
-| Goldie          | `kin_shake`    | `15` |
-| Griller         | `grill`        | `17` |
-| Mudmouth        | `doro_shake`   | `20` |
+| English name    | stat.ink key   | SplatNet 3 key* |
+| --------------- | -------------- | --------------- |
+| Steelhead       | `bakudan`      | `4`             |
+| Flyfish         | `katapad`      | `5`             |
+| Scrapper        | `teppan`       | `6`             |
+| Steel Eel       | `hebi`         | `7`             |
+| Stinger         | `tower`        | `8`             |
+| Maws            | `mogura`       | `9`             |
+| Drizzler        | `koumori`      | `10`            |
+| Fish Stick      | `hashira`      | `11`            |
+| Flipper-Flopper | `diver`        | `12`            |
+| Big Shot        | `tekkyu`       | `13`            |
+| Slammin' Lid    | `nabebuta`     | `14`            |
+| Goldie          | `kin_shake`    | `15`            |
+| Griller         | `grill`        | `17`            |
+| Mudmouth        | `doro_shake`   | `20`            |
 
 | English name | stat.ink key | SplatNet 3 key* |
 | ------------ | ------------ | --------------- |
-| Cohozuna     | `yokozuna`     | `23` |
+| Cohozuna     | `yokozuna`   | `23`            |
+
+### Event waves
+
+https://stat.ink/api-info/salmon-event3
+
+*Prefixed with `CoopEventWave-` and encoded in Base64
+
+| English name       | stat.ink key          | SplatNet 3 key* |
+| ------------------ | --------------------- | --------------- |
+| Rush               | `rush`                | `1`             |
+| Goldie Seeking     | `goldie_seeking`      | `2`             |
+| The Griller        | `the_griller`         | `3`             |
+| The Mothership     | `the_mothership`      | `4`             |
+| Fog                | `fog`                 | `5`             |
+| Cohock Charge      | `cohock_charge`       | `6`             |
+| Giant Tornado      | `giant_tornado`       | `7`             |
+| Mudmouth Eruptions | `mudmouth_eruption`   | `8`             |
 
 ## Abilities
 

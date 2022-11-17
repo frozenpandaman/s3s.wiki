@@ -162,6 +162,20 @@ https://stat.ink/api-info/salmon-event3
 | Giant Tornado      | `giant_tornado`       | `7`             |
 | Mudmouth Eruptions | `mudmouth_eruption`   | `8`             |
 
+### Uniforms
+
+*Prefixed with `CoopUniform-` and encoded in Base64
+
+| English name    | stat.ink key | SplatNet 3 key* |
+| --------------- | ------------ | --------------- |
+| Orange Slopsuit | `orange`     | `1`             |
+| Green Slopsuit  | `green`      | `2`             |
+| Yellow Slopsuit | `yellow`     | `3`             |
+| Pink Slopsuit   | `pink`       | `4`             |
+| Blue Slopsuit   | `blue`       | `5`             |
+| Black Slopsuit  | `black`      | `6`             |
+| White Slopsuit  | `white`      | `7`             |
+
 ## Abilities
 
 https://stat.ink/api-info/ability3

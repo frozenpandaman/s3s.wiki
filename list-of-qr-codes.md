@@ -1,3 +1,9 @@
+These can be input into SplatNet 3 when [accessing it via your browser](https://github.com/frozenpandaman/s3s#accessing-splatnet-3-from-your-browser) to redeem in-game rewards. See [Inkipedia](https://splatoonwiki.org/wiki/List_of_post-release_content_in_Splatoon_3#QR_codes) for more information.
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/7245874/202697914-f0196876-fed9-4cd3-89f6-b29499982785.png">
+
+### List of QR codes
+
 * **Celebrating the launch of Splatoon 3** / スプラトゥーン3 発売記念
   * Code: `T-70d4a447-6cca-48ca-bc77-64917edc4070`
   * Release date: 2022-09-08

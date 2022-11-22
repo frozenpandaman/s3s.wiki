@@ -1,0 +1,1 @@
+See the page on the splatnet2statink wiki for information on automation: https://github.com/frozenpandaman/splatnet2statink/wiki/automation

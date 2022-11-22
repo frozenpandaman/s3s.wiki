@@ -89,7 +89,9 @@ https://stat.ink/api-info/weapon3
 | Tentatek Splattershot  |                    |                 |
 | Dapple Dualies Nouveau |                    |                 |
 | Forge Splattershot Pro |                    |                 |
-
+| Aerospray RG           |                    |                 |
+| Slosher Deco           |                    |                 |
+| Inkbrush Nouveau       |                    |                 |
 
 | English name        | stat.ink key       | SplatNet 3 key* |
 | ------------------- | ------------------ | --------------- |

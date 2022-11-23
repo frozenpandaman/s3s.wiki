@@ -112,7 +112,7 @@ https://stat.ink/api-info/weapon3
 | Spawning Grounds        | `dam`        | `1`             |
 | Sockeye Station         | `aramaki`    | `2`             |
 | Gone Fission Hydroplant | `meuniere`   | `7`             |
-| Marooner's Bay          |              |                 |
+| Marooner's Bay          | `donburako`  |                 |
 
 ### Ranks
 

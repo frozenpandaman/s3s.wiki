@@ -1,1 +1,7 @@
-See the page on the splatnet2statink wiki for information on automation: https://github.com/frozenpandaman/splatnet2statink/wiki/automation
+s3s may be configured to run automatically, either as a [cron job](https://en.wikipedia.org/wiki/Cron) (`-r` mode) or as a [daemon](https://en.wikipedia.org/wiki/Daemon_\(computing\)) (`-M` mode), or with other services. If you run this script automatically, please set it to auto-accept any updates and monitor it regularly.
+
+For more information and resources on automation, see the corresponding page on the splatnet2statink wiki: https://github.com/frozenpandaman/splatnet2statink/wiki/automation
+
+For Docker support, see the following links:
+- https://hub.docker.com/r/isseim/s3s
+- https://git.tacam.de/Lukas/s3s-docker

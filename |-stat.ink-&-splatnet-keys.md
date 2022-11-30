@@ -18,8 +18,8 @@ https://stat.ink/api-info/stage3
 | Sturgeon Shipyard    | `chozame`, `shipyard`  | `14`            |
 | MakoMart             | `zatou`, `mart`        | `15`            |
 | Wahoo World          | `sumeshi`, `world`     | `16`            |
-| Flounder Heights     |                        |                 |
-| Brinewater Springs   |                        |                 |
+| Flounder Heights     | `hirame`, `heights`    |                 |
+| Brinewater Springs   | `kusaya`, `springs`    |                 |
 
 ## Weapons
 
@@ -92,6 +92,10 @@ https://stat.ink/api-info/weapon3
 | Aerospray RG           |                    |                 |
 | Slosher Deco           |                    |                 |
 | Inkbrush Nouveau       |                    |                 |
+| Luna Blaster Neo | | |
+| Zink Mini Splatling | | |
+| Carbon Roller Deco | | |
+| Custom Splattershot Jr. | | |
 
 | English name        | stat.ink key       | SplatNet 3 key* |
 | ------------------- | ------------------ | --------------- |
@@ -100,6 +104,7 @@ https://stat.ink/api-info/weapon3
 | Grizzco Brella      | `kuma_brella`      | `26900`         |
 | Grizzco Stringer    | `kuma_stringer`    | `27900`         |
 | Grizzco Slosher     | `kuma_slosher`     | `23900`         | 
+| Grizzco Splatana    |                    |                 | 
 
 ## Salmon Run
 

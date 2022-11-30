@@ -101,10 +101,10 @@ https://stat.ink/api-info/weapon3
 | ------------------- | ------------------ | --------------- |
 | Grizzco Blaster     | `kuma_blaster`     | `20900`         |
 | Grizzco Charger     | `kuma_charger`     | `22900`         |
+| Grizzco Slosher     | `kuma_slosher`     | `23900`         | 
 | Grizzco Brella      | `kuma_brella`      | `26900`         |
 | Grizzco Stringer    | `kuma_stringer`    | `27900`         |
-| Grizzco Slosher     | `kuma_slosher`     | `23900`         | 
-| Grizzco Splatana    |                    |                 | 
+| Grizzco Splatana    |                    | `28900`         | 
 
 ## Salmon Run
 

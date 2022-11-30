@@ -43,6 +43,7 @@ https://stat.ink/api-info/weapon3
 | N-ZAP '85               | `nzap85`               | `60`            |
 | .96 Gal                 | `96gal`                | `80`            |
 | Jet Squelcher           | `jetsweeper`           | `90`            |
+| Splattershot Nova       | `spaceshooter`         | `100`           |
 | Luna Blaster            | `nova`                 | `200`           |
 | Luna Blaster Neo        | `nova_neo`             | `201`           |
 | Blaster                 | `hotblaster`           | `210`           |
@@ -58,6 +59,7 @@ https://stat.ink/api-info/weapon3
 | Splat Roller            | `splatroller`          | `1010`          |
 | Dynamo Roller           | `dynamo`               | `1020`          |
 | Flingza Roller          | `variableroller`       | `1030`          |
+| Big Swig Roller         | `wideroller`           | `1040`          |
 | Inkbrush                | `pablo`                | `1100`          |
 | Inkbrush Nouveau        | `pablo_hue`            | `1101`          |
 | Octobrush               | `hokusai`              | `1110`          |
@@ -68,6 +70,7 @@ https://stat.ink/api-info/weapon3
 | E-liter 4K Scope        | `liter4k_scope`        | `2040`          |
 | Bamboozler 14 Mk I      | `bamboo14mk1`          | `2050`          |
 | Goo Tuber               | `soytuber`             | `2060`          |
+| Snipewriter 5H          | `rpen_5h`              | `2070`          |
 | Slosher                 | `bucketslosher`        | `3000`          |
 | Slosher Deco            | `bucketslosher_deco`   | `3001`          |
 | Tri-Slosher             | `hissen`               | `3010`          |
@@ -93,9 +96,6 @@ https://stat.ink/api-info/weapon3
 | REEF-LUX 450            | `lact450`              | `7020`          |
 | Splatana Wiper          | `drivewiper`           | `8000`          |
 | Splatana Stamper        | `jimuwiper`            | `8010`          |
-| Splattershot Nova       | `spaceshooter`         |                 |
-| Big Swig Roller         | `wideroller`           |                 |
-| Snipewriter 5H          | `rpen_5h`              |                 |
 
 | English name        | stat.ink key       | SplatNet 3 key* |
 | ------------------- | ------------------ | --------------- |

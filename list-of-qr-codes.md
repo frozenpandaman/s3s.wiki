@@ -14,3 +14,8 @@ These can be input into SplatNet 3 when [accessing it via your browser](https://
   * Release date: 2022-10-07
   * Release method: [@SplatoonNA](https://twitter.com/SplatoonNA/status/1578550751999455233), [@SplatoonJP](https://twitter.com/SplatoonJP/status/1578554519667224577)
   * Reward: [Splashtag banner](https://cdn.wikimg.net/en/splatoonwiki/images/f/fc/S3_Banner_902.png)
+* **Chill Season 2022 Kickoff Celebration** / 2022冬 Chill Season 開幕記念
+  * Code: `T-4772dcaa-81e5-4b56-8883-f834b823f078`
+  * Release date: 2022-11-30
+  * Release method: [@SplatoonJP](https://twitter.com/SplatoonJP/status/1598150140606394369)
+  * Reward: Crab-N-Go Mega Mountain a la Marigold (party 200% battle cash) ticket

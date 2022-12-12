@@ -119,9 +119,9 @@ https://stat.ink/api-info/weapon3
 | Marooner's Bay          | `donburako`  | `6`             |
 | Gone Fission Hydroplant | `meuniere`   | `7`             |
 
-| English name            | stat.ink key | SplatNet 3 key* |
-| ----------------------- | ------------ | --------------- |
-| Wahoo World             |              | `100`           |
+| English name            | stat.ink key       | SplatNet 3 key* |
+| ----------------------- | ------------------ | --------------- |
+| Wahoo World             | `sumeshi`, `world` | `100`           |
 
 ### Ranks
 

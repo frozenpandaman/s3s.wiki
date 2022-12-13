@@ -32,3 +32,16 @@ This is a display error only; in this example, the SplatNet JSON records the pay
 | ![image](https://user-images.githubusercontent.com/7245874/202724211-2b9a45cf-54ec-41ff-ac6f-c858e07eca8c.png) | ![image](https://user-images.githubusercontent.com/7245874/202724641-93d74d43-7b3a-4555-a5ba-445760673c7e.png) |
 
 
+## Mothership Golden Egg count discrepancy 
+
+The counts for Golden Eggs collected by each player does not account for those stolen by the Mothership.
+
+Display at top: 108
+
+Wave totals: 32 + 38 + 38 = 108
+
+Player totals: 26 + 18 + 28 + 39 = 111
+
+| In-game display | SplatNet display |
+| :-------------: | :--------------: |
+| – | <img width="441" alt="image" src="https://user-images.githubusercontent.com/7245874/207315095-15cf4920-513b-4d89-8bc7-57e7169b6549.png"> |

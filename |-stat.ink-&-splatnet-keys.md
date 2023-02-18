@@ -20,6 +20,8 @@ https://stat.ink/api-info/stage3
 | Sturgeon Shipyard    | `chozame`, `shipyard`  | `14`            |
 | MakoMart             | `zatou`, `mart`        | `15`            |
 | Wahoo World          | `sumeshi`, `world`     | `16`            |
+| Manta Maria          | `manta`                |                 |
+| ?                    |                        |                 |
 
 ## Weapons
 
@@ -30,9 +32,11 @@ https://stat.ink/api-info/weapon3
 | English name            | stat.ink key           | SplatNet 3 key* |
 | ----------------------- | ---------------------- | --------------- |
 | Sploosh-o-matic         | `bold`                 | `0`             |
+| Neo Sploosh-o-matic     |                        | `1`             |
 | Splattershot Jr.        | `wakaba`               | `10`            |
 | Custom Splattershot Jr. | `momiji`               | `11`            |
 | Splash-o-matic          | `sharp`                | `20`            |
+| Neo Splash-o-matic      |                        | `21`            |
 | Aerospray MG            | `promodeler_mg`        | `30`            |
 | Aerospray RG            | `promodeler_rg`        | `31`            |
 | Splattershot            | `sshooter`             | `40`            |
@@ -41,22 +45,29 @@ https://stat.ink/api-info/weapon3
 | Splattershot Pro        | `prime`                | `70`            |
 | Forge Splattershot Pro  | `prime_collabo`        | `71`            |
 | N-ZAP '85               | `nzap85`               | `60`            |
+| N-ZAP '89               | `nzap89`               | `61`            |
 | .96 Gal                 | `96gal`                | `80`            |
+| .96 Gal Deco            | `96gal_deco`           | `81`            |
 | Jet Squelcher           | `jetsweeper`           | `90`            |
+| Custom Jet Squelcher    |                        | `91`            |
 | Splattershot Nova       | `spaceshooter`         | `100`           |
 | Luna Blaster            | `nova`                 | `200`           |
 | Luna Blaster Neo        | `nova_neo`             | `201`           |
 | Blaster                 | `hotblaster`           | `210`           |
 | Range Blaster           | `longblaster`          | `220`           |
 | Clash Blaster           | `clashblaster`         | `230`           |
+| Clash Blaster neo       | `clashblaster_neo`     | `231`           |
 | Rapid Blaster           | `rapid`                | `240`           |
+| Rapid Blaster Deco      |                        | `241`           |
 | Rapid Blaster Pro       | `rapid_elite`          | `250`           |
 | L-3 Nozzlenose          | `l3reelgun`            | `300`           |
+| L-3 Nozzlenose D        |                        | `301`           |
 | H-3 Nozzlenose          | `h3reelgun`            | `310`           |
 | Squeezer                | `bottlegeyser`         | `400`           |
 | Carbon Roller           | `carbon`               | `1000`          |
 | Carbon Roller Deco      | `carbon_deco`          | `1001`          |
 | Splat Roller            | `splatroller`          | `1010`          |
+| Krak-On Splat Roller    | `splatroller_collabo`  | `1011`          |
 | Dynamo Roller           | `dynamo`               | `1020`          |
 | Flingza Roller          | `variableroller`       | `1030`          |
 | Big Swig Roller         | `wideroller`           | `1040`          |
@@ -65,7 +76,9 @@ https://stat.ink/api-info/weapon3
 | Octobrush               | `hokusai`              | `1110`          |
 | Classic Squiffer        | `squiclean_a`          | `2000`          |
 | Splat Charger           | `splatcharger`         | `2010`          |
+| ___ Splat Charger       |                        |                 |
 | Splatterscope           | `splatscope`           | `2020`          |
+| ___ Splatterscope       |                        |                 |
 | E-liter 4K              | `liter4k`              | `2030`          |
 | E-liter 4K Scope        | `liter4k_scope`        | `2040`          |
 | Bamboozler 14 Mk I      | `bamboo14mk1`          | `2050`          |
@@ -74,6 +87,7 @@ https://stat.ink/api-info/weapon3
 | Slosher                 | `bucketslosher`        | `3000`          |
 | Slosher Deco            | `bucketslosher_deco`   | `3001`          |
 | Tri-Slosher             | `hissen`               | `3010`          |
+| Tri-Slosher Nouveau     |                        | `3011`          |
 | Sloshing Machine        | `screwslosher`         | `3020`          |
 | Bloblobber              | `furo`                 | `3030`          |
 | Explosher               | `explosher`            | `3040`          |
@@ -230,8 +244,3 @@ https://stat.ink/api-info/ability3
 | Object Shredder   | `object_shredder`   | `9d982dc1a7a8a427d74df0edcebcc13383c325c96e75af17b9cdb6f4e8dafb24` |
 | Drop Roller       | `drop_roller`       | `18f03a68ee64da0a2e4e40d6fc19de2e9af3569bb6762551037fd22cf07b7d2d` |
 | ? (Locked)        | null                | `dc937b59892604f5a86ac96936cd7ff09e25f18ae6b758e8014a24c7fa039e91` |
-
-## Gear
-
-* https://splatoonwiki.org/wiki/Checklist_of_gear_in_Splatoon_3
-* https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/USen.json#L1852-L2170 ([ja](https://github.com/Leanny/leanny.github.io/blob/master/splat3/data/language/JPja.json#L1852-L2170))

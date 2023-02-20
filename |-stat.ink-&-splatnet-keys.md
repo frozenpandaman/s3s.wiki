@@ -136,6 +136,7 @@ https://stat.ink/api-info/weapon3
 | English name            | stat.ink key       | SplatNet 3 key* |
 | ----------------------- | ------------------ | --------------- |
 | Wahoo World             | `sumeshi`, `world` | `100`           |
+| Inkblot Art Academy     |                    |                 |
 
 ### Ranks
 
@@ -179,6 +180,7 @@ https://stat.ink/api-info/boss-salmonid3
 | English name | stat.ink key | SplatNet 3 key* |
 | ------------ | ------------ | --------------- |
 | Cohozuna     | `yokozuna`   | `23`            |
+| Horrorboros  |              |                 |
 
 ### Event waves
 

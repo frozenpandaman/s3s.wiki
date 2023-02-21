@@ -76,9 +76,9 @@ https://stat.ink/api-info/weapon3
 | Octobrush               | `hokusai`              | `1110`          |
 | Classic Squiffer        | `squiclean_a`          | `2000`          |
 | Splat Charger           | `splatcharger`         | `2010`          |
-| Z+F Splat Charger       |                        | `2011`          |
+| Z+F Splat Charger       | `splatcharger_collabo` | `2011`          |
 | Splatterscope           | `splatscope`           | `2020`          |
-| Z+F Splatterscope       |                        | `2021`          |
+| Z+F Splatterscope       | `splatscope_collabo`   | `2021`          |
 | E-liter 4K              | `liter4k`              | `2030`          |
 | E-liter 4K Scope        | `liter4k_scope`        | `2040`          |
 | Bamboozler 14 Mk I      | `bamboo14mk1`          | `2050`          |
@@ -180,7 +180,7 @@ https://stat.ink/api-info/boss-salmonid3
 | English name | stat.ink key | SplatNet 3 key* |
 | ------------ | ------------ | --------------- |
 | Cohozuna     | `yokozuna`   | `23`            |
-| Horrorboros  |              |                 |
+| Horrorboros  | `tatsu`      |                 |
 
 ### Event waves
 

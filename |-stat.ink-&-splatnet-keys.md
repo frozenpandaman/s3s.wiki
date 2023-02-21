@@ -58,10 +58,10 @@ https://stat.ink/api-info/weapon3
 | Clash Blaster           | `clashblaster`         | `230`           |
 | Clash Blaster neo       | `clashblaster_neo`     | `231`           |
 | Rapid Blaster           | `rapid`                | `240`           |
-| Rapid Blaster Deco      |                        | `241`           |
+| Rapid Blaster Deco      | `rapid_deco`           | `241`           |
 | Rapid Blaster Pro       | `rapid_elite`          | `250`           |
 | L-3 Nozzlenose          | `l3reelgun`            | `300`           |
-| L-3 Nozzlenose D        |                        | `301`           |
+| L-3 Nozzlenose D        | `l3reelgun_d`          | `301`           |
 | H-3 Nozzlenose          | `h3reelgun`            | `310`           |
 | Squeezer                | `bottlegeyser`         | `400`           |
 | Carbon Roller           | `carbon`               | `1000`          |

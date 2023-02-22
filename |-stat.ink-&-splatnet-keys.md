@@ -21,7 +21,7 @@ https://stat.ink/api-info/stage3
 | MakoMart             | `zatou`, `mart`        | `15`            |
 | Wahoo World          | `sumeshi`, `world`     | `16`            |
 | Manta Maria          | `manta`                |                 |
-| Um'ami Ruins         |                        |                 |
+| Um'ami Ruins         | `nampla`               |                 |
 
 ## Weapons
 

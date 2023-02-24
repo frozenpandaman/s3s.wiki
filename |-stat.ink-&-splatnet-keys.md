@@ -32,11 +32,11 @@ https://stat.ink/api-info/weapon3
 | English name            | stat.ink key           | SplatNet 3 key* |
 | ----------------------- | ---------------------- | --------------- |
 | Sploosh-o-matic         | `bold`                 | `0`             |
-| Neo Sploosh-o-matic     |                        | `1`             |
+| Neo Sploosh-o-matic     | `bol_neo`              | `1`             |
 | Splattershot Jr.        | `wakaba`               | `10`            |
 | Custom Splattershot Jr. | `momiji`               | `11`            |
 | Splash-o-matic          | `sharp`                | `20`            |
-| Neo Splash-o-matic      |                        | `21`            |
+| Neo Splash-o-matic      | `sharp_neo`            | `21`            |
 | Aerospray MG            | `promodeler_mg`        | `30`            |
 | Aerospray RG            | `promodeler_rg`        | `31`            |
 | Splattershot            | `sshooter`             | `40`            |
@@ -49,7 +49,7 @@ https://stat.ink/api-info/weapon3
 | .96 Gal                 | `96gal`                | `80`            |
 | .96 Gal Deco            | `96gal_deco`           | `81`            |
 | Jet Squelcher           | `jetsweeper`           | `90`            |
-| Custom Jet Squelcher    |                        | `91`            |
+| Custom Jet Squelcher    | `jetsweeper_custom`    | `91`            |
 | Splattershot Nova       | `spaceshooter`         | `100`           |
 | Luna Blaster            | `nova`                 | `200`           |
 | Luna Blaster Neo        | `nova_neo`             | `201`           |
@@ -87,7 +87,7 @@ https://stat.ink/api-info/weapon3
 | Slosher                 | `bucketslosher`        | `3000`          |
 | Slosher Deco            | `bucketslosher_deco`   | `3001`          |
 | Tri-Slosher             | `hissen`               | `3010`          |
-| Tri-Slosher Nouveau     |                        | `3011`          |
+| Tri-Slosher Nouveau     | `hissen_hue`           | `3011`          |
 | Sloshing Machine        | `screwslosher`         | `3020`          |
 | Bloblobber              | `furo`                 | `3030`          |
 | Explosher               | `explosher`            | `3040`          |

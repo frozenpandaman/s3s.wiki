@@ -1,1 +1,1 @@
-s3s (ↄ) 2017–2022 eli fessler (frozenpandaman), clovervidia under the GPLv3 license
+s3s (ↄ) 2017–2023 eli fessler (frozenpandaman), clovervidia under the GPLv3 license

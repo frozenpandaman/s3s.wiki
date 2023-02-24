@@ -8,3 +8,4 @@ If you'd like to request support for a feature that can be enabled/disabled with
 * `ignore_private_jobs` (since v0.3.1): Ignores all Private Job results (for use with Salmon Run) and does not upload them to stat.ink. To enable, set to `true`.
 * `app_user_agent` (since v0.0.1): Overrides the default user agent used in SplatNet 3 requests. Should specify a mobile web browser's User-Agent string.
 * `force_uploads` (since v0.1.4): Force (re)uploading of certain results that may have been already uploaded previously (normally would be skipped despite a change in UUID calculation). To enable, set to `true`.
+* `errors_pass_silently` (since v0.3.2): Do not exit s3s upon encountering an error when checking for missing battles or uploading results.

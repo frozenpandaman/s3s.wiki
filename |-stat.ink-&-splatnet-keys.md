@@ -32,7 +32,7 @@ https://stat.ink/api-info/weapon3
 | English name            | stat.ink key           | SplatNet 3 key* |
 | ----------------------- | ---------------------- | --------------- |
 | Sploosh-o-matic         | `bold`                 | `0`             |
-| Neo Sploosh-o-matic     | `bol_neo`              | `1`             |
+| Neo Sploosh-o-matic     | `bold_neo`             | `1`             |
 | Splattershot Jr.        | `wakaba`               | `10`            |
 | Custom Splattershot Jr. | `momiji`               | `11`            |
 | Splash-o-matic          | `sharp`                | `20`            |

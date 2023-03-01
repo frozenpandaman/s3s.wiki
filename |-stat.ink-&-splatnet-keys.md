@@ -203,15 +203,19 @@ https://stat.ink/api-info/salmon-event3
 
 *Prefixed with `CoopUniform-` and encoded in Base64
 
-| English name    | stat.ink key | SplatNet 3 key* |
-| --------------- | ------------ | --------------- |
-| Orange Slopsuit | `orange`     | `1`             |
-| Green Slopsuit  | `green`      | `2`             |
-| Yellow Slopsuit | `yellow`     | `3`             |
-| Pink Slopsuit   | `pink`       | `4`             |
-| Blue Slopsuit   | `blue`       | `5`             |
-| Black Slopsuit  | `black`      | `6`             |
-| White Slopsuit  | `white`      | `7`             |
+| English name     | stat.ink key | SplatNet 3 key* |
+| ---------------- | ------------ | --------------- |
+| Orange Slopsuit  | `orange`     | `1`             |
+| Green Slopsuit   | `green`      | `2`             |
+| Yellow Slopsuit  | `yellow`     | `3`             |
+| Pink Slopsuit    | `pink`       | `4`             |
+| Blue Slopsuit    | `blue`       | `5`             |
+| Black Slopsuit   | `black`      | `6`             |
+| White Slopsuit   | `white`      | `7`             |
+| Orange Gloopsuit |              | `8`             |
+| Black Gloopsuit  |              | `9`             |
+| Yellow Gloopsuit |              | `10`            |
+| Brown Gloopsuit  |              | `11`            |
 
 ## Abilities
 

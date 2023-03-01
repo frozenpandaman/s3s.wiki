@@ -10,6 +10,7 @@ https://stat.ink/api-info/stage3
 | Eeltail Alley        | `gonzui`, `alley`      | `2`             |
 | Hagglefish Market    | `yagara`, `market`     | `3`             |
 | Undertow Spillway    | `mategai`, `spillway`  | `4`             |
+| Um'ami Ruins         | `nampla`               | `5`             |
 | Mincemeat Metalworks | `namero`, `metalworks` | `6`             |
 | Brinewater Springs   | `kusaya`, `springs`    | `7`             |
 | Flounder Heights     | `hirame`, `heights`    | `9`             |
@@ -20,8 +21,7 @@ https://stat.ink/api-info/stage3
 | Sturgeon Shipyard    | `chozame`, `shipyard`  | `14`            |
 | MakoMart             | `zatou`, `mart`        | `15`            |
 | Wahoo World          | `sumeshi`, `world`     | `16`            |
-| Manta Maria          | `manta`                |                 |
-| Um'ami Ruins         | `nampla`               |                 |
+| Manta Maria          | `manta`                | `18`            |
 
 ## Weapons
 
@@ -136,7 +136,7 @@ https://stat.ink/api-info/weapon3
 | English name            | stat.ink key       | SplatNet 3 key* |
 | ----------------------- | ------------------ | --------------- |
 | Wahoo World             | `sumeshi`, `world` | `100`           |
-| Inkblot Art Academy     |                    |                 |
+| Inkblot Art Academy     | `amabi`, `academy` | `102`           |
 
 ### Ranks
 

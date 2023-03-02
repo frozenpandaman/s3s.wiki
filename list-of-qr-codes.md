@@ -18,20 +18,9 @@ These can be input into SplatNet 3 when [accessing it via your browser](https://
   * Code: `T-4772dcaa-81e5-4b56-8883-f834b823f078`
   * Release date: 2022-11-30
   * Release method: [@SplatoonJP](https://twitter.com/SplatoonJP/status/1598150140606394369), [@NintendoUK](https://twitter.com/NintendoUK/status/1598256870296264704), [@SplatoonNA](https://twitter.com/SplatoonNA/status/1598316004370677767)
-  * Reward: Crab-N-Go Mega Mountain a la Marigold (party 200% battle cash) ticket
+  * Reward: Crab-N-Go Mega Mountain a la Marigold (double battle cash for party) ticket
 * **Splatoon Koshien 2023** / スプラトゥーン甲子園2023
   * Code: `T-a180d3f3-108b-4fd4-80ba-f722befbceb4`
   * Release date: 2023-03-01
   * Release method: [@SplatoonJP](https://twitter.com/SplatoonJP/status/1631181427340644353), [Koshien website](https://www.nintendo.co.jp/splatoon/koshien2023/index.html#nameplate)
-
-T-a180d3f3-108b-4fd4-80ba-f722befbceb4
---
-
-
-<br class="Apple-interchange-newline">
-
-T-a180d3f3-108b-4fd4-80ba-f722befbceb4
---
-
-
-<br class="Apple-interchange-newline">
+  * Reward: [Splashtag banner](https://cdn.wikimg.net/en/splatoonwiki/images/4/4f/S3_Banner_912.png)

@@ -180,7 +180,7 @@ https://stat.ink/api-info/boss-salmonid3
 | English name | stat.ink key | SplatNet 3 key* |
 | ------------ | ------------ | --------------- |
 | Cohozuna     | `yokozuna`   | `23`            |
-| Horrorboros  | `tatsu`      |                 |
+| Horrorboros  | `tatsu`      | `24`            |
 
 ### Event waves
 

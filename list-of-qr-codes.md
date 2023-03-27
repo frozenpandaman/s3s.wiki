@@ -24,3 +24,8 @@ These can be input into SplatNet 3 when [accessing it via your browser](https://
   * Release date: 2023-03-01
   * Release method: [@SplatoonJP](https://twitter.com/SplatoonJP/status/1631181427340644353), [Koshien website](https://www.nintendo.co.jp/splatoon/koshien2023/index.html#nameplate)
   * Reward: [Splashtag banner](https://cdn.wikimg.net/en/splatoonwiki/images/4/4f/S3_Banner_912.png)
+* **Splatoon 3 North American Championship 2023**
+  * Code: `T-258a05ea-a6cb-491b-81c8-2c0d894d37ad`
+  * Release date: 2023-03-026
+  * Release method: In-person @ PAX East, [YouTube stream](https://www.youtube.com/watch?v=aNdesjIP2AA&t=10212s), [Twitch stream](https://clips.twitch.tv/SparklyFriendlySmoothieNononoCat-7cgF2NmOXlXUKKL9), [@SplatoonJP](https://twitter.com/SplatoonJP/status/1640186885850161154)
+  * Reward: [Splashtag banner](https://cdn.wikimg.net/en/splatoonwiki/images/9/9e/S3_Banner_913.png)

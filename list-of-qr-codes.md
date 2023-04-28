@@ -18,7 +18,7 @@ These can be input into SplatNet 3 when [accessing it via your browser](https://
   * Code: `T-4772dcaa-81e5-4b56-8883-f834b823f078`
   * Release date: 2022-11-30
   * Release method: [@SplatoonJP](https://twitter.com/SplatoonJP/status/1598150140606394369), [@NintendoUK](https://twitter.com/NintendoUK/status/1598256870296264704), [@SplatoonNA](https://twitter.com/SplatoonNA/status/1598316004370677767)
-  * Reward: Crab-N-Go Mega Mountain a la Marigold (double battle cash for party) ticket
+  * Reward: Mega Mountain a la Marigold (2x battle cash for party) food ticket
 * **Splatoon Koshien 2023** / スプラトゥーン甲子園2023
   * Code: `T-a180d3f3-108b-4fd4-80ba-f722befbceb4`
   * Release date: 2023-03-01
@@ -29,3 +29,8 @@ These can be input into SplatNet 3 when [accessing it via your browser](https://
   * Release date: 2023-03-26
   * Release method: In-person at PAX East [(picture)](https://twitter.com/JakeMcmindes/status/1640041551903465476), [YouTube stream](https://www.youtube.com/watch?v=aNdesjIP2AA&t=10212s), [Twitch stream](https://clips.twitch.tv/SparklyFriendlySmoothieNononoCat-7cgF2NmOXlXUKKL9), [@SplatoonJP](https://twitter.com/SplatoonJP/status/1640186885850161154), [@SplatoonNA](https://twitter.com/SplatoonNA/status/1640186892908937217)
   * Reward: [Splashtag banner](https://cdn.wikimg.net/en/splatoonwiki/images/9/9e/S3_Banner_913.png)
+* **The Legend of Zelda Splatfest**
+  * Code: `T-a0d33839-8cbc-45e6-9efe-44f669986311`
+  * Release date: 2023-04-28
+  * Release method:[@SplatoonJP](https://twitter.com/SplatoonJP/status/1651866591678832640)
+  * Reward: Mega Mountain a la Marigold (2x battle cash for party) food ticket

@@ -32,5 +32,5 @@ These can be input into SplatNet 3 when [accessing it via your browser](https://
 * **The Legend of Zelda Splatfest** / ゼルダの伝説 コラボフェス
   * Code: `T-a0d33839-8cbc-45e6-9efe-44f669986311`
   * Release date: 2023-04-28
-  * Release method:[@SplatoonJP](https://twitter.com/SplatoonJP/status/1651866591678832640)
+  * Release method:[@SplatoonJP](https://twitter.com/SplatoonJP/status/1651866591678832640), [@SplatoonNA](https://twitter.com/SplatoonNA/status/1651934311929528322)
   * Reward: Mega Mountain a la Marigold (2x battle cash for party) food ticket

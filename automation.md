@@ -4,4 +4,5 @@ For more information and resources on automation, see the corresponding page on 
 
 For Docker support, see the following links:
 - https://hub.docker.com/r/isseim/s3s
-- https://git.tacam.de/Lukas/s3s-docker
+- https://github.com/frozenpandaman/s3s/pull/78
+- https://github.com/frozenpandaman/splatnet2statink/wiki/automation#docker

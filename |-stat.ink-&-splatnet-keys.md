@@ -151,7 +151,7 @@ https://stat.ink/api-info/weapon3
 | ----------------------- | --------------------- | --------------- |
 | Wahoo World             | `sumeshi`, `world`    | `100`           |
 | Inkblot Art Academy     | `amabi`, `academy`    | `102`           |
-| Undertow Spillway       | `mategai`, `spillway` |                 |
+| Undertow Spillway       | `mategai`, `spillway` | `103`           |
 
 ### Ranks
 

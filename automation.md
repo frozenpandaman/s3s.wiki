@@ -6,3 +6,6 @@ For Docker support, see the following links:
 - https://hub.docker.com/r/isseim/s3s
 - https://github.com/frozenpandaman/s3s/pull/78
 - https://github.com/frozenpandaman/splatnet2statink/wiki/automation#docker
+
+For setup via the Arch User Repository (AUR), see the following link:
+ - https://github.com/North-West-Wind/s3s-setup

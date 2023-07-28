@@ -34,3 +34,8 @@ These can be input into SplatNet 3 when [accessing it via your browser](https://
   * Release date: 2023-04-28
   * Release method:[@SplatoonJP](https://twitter.com/SplatoonJP/status/1651866591678832640), [@SplatoonNA](https://twitter.com/SplatoonNA/status/1651934311929528322)
   * Reward: Mega Mountain a la Marigold (2x battle cash for party) food ticket
+* **Sizzle Season 2023 Celebration** / 2023夏 Sizzle Season 夏休み記念
+  * Code: `Sizzle Season 2023 Celebration`
+  * Release date: 2023-07-26
+  * Release method:[@SplatoonJP](https://twitter.com/SplatoonJP/status/1684399176929665026)
+  * Reward: Splashtag title

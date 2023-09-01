@@ -10,10 +10,10 @@ https://stat.ink/api-info/stage3
 | Eeltail Alley        | `gonzui`, `alley`      | `2`             |
 | Hagglefish Market    | `yagara`, `market`     | `3`             |
 | Undertow Spillway    | `mategai`, `spillway`  | `4`             |
-| Um'ami Ruins         | `nampla`               | `5`             |
+| Um'ami Ruins         | `nampla`, `ruins`      | `5`             |
 | Mincemeat Metalworks | `namero`, `metalworks` | `6`             |
 | Brinewater Springs   | `kusaya`, `springs`    | `7`             |
-| Barnacle & Dime      | `taraport`             | `8`             |
+| Barnacle & Dime      | `taraport`, `b_and_d`  | `8`             |
 | Flounder Heights     | `hirame`, `heights`    | `9`             |
 | Hammerhead Bridge    | `masaba`, `bridge`     | `10`            |
 | Museum d'Alfonsino   | `kinmedai`, `museum`   | `11`            |
@@ -22,8 +22,10 @@ https://stat.ink/api-info/stage3
 | Sturgeon Shipyard    | `chozame`, `shipyard`  | `14`            |
 | MakoMart             | `zatou`, `mart`        | `15`            |
 | Wahoo World          | `sumeshi`, `world`     | `16`            |
-| Humpback Pump Track  | `kombu`                | `17`            |
+| Humpback Pump Track  | `kombu`, `track`       | `17`            |
 | Manta Maria          | `manta`                | `18`            |
+| Crableg Capital      | `takaashi`, `capital`  | `19`            |
+| Shipshape Cargo Co.  | `ohyo`, `cargo`        | `20`            |
 
 ## Weapons
 
@@ -31,104 +33,115 @@ https://stat.ink/api-info/weapon3
 
 *Prefixed with `Weapon-` and encoded in Base64. For returning weapons, same as in [splatnet2statink/dbs.py](https://github.com/frozenpandaman/splatnet2statink/blob/master/dbs.py)
 
-| English name             | stat.ink key             | SplatNet 3 key* |
-| ------------------------ | ------------------------ | --------------- |
-| Sploosh-o-matic          | `bold`                   | `0`             |
-| Neo Sploosh-o-matic      | `bold_neo`               | `1`             |
-| Splattershot Jr.         | `wakaba`                 | `10`            |
-| Custom Splattershot Jr.  | `momiji`                 | `11`            |
-| Splash-o-matic           | `sharp`                  | `20`            |
-| Neo Splash-o-matic       | `sharp_neo`              | `21`            |
-| Aerospray MG             | `promodeler_mg`          | `30`            |
-| Aerospray RG             | `promodeler_rg`          | `31`            |
-| Splattershot             | `sshooter`               | `40`            |
-| Tentatek Splattershot    | `sshooter_collabo`       | `41`            |
-| .52 Gal                  | `52gal`                  | `50`            |
-| Splattershot Pro         | `prime`                  | `70`            |
-| Forge Splattershot Pro   | `prime_collabo`          | `71`            |
-| N-ZAP '85                | `nzap85`                 | `60`            |
-| N-ZAP '89                | `nzap89`                 | `61`            |
-| .96 Gal                  | `96gal`                  | `80`            |
-| .96 Gal Deco             | `96gal_deco`             | `81`            |
-| Jet Squelcher            | `jetsweeper`             | `90`            |
-| Custom Jet Squelcher     | `jetsweeper_custom`      | `91`            |
-| Splattershot Nova        | `spaceshooter`           | `100`           |
-| Annaki Splattershot Nova | `spaceshooter_collabo`   | `101`           |
-| Luna Blaster             | `nova`                   | `200`           |
-| Luna Blaster Neo         | `nova_neo`               | `201`           |
-| Blaster                  | `hotblaster`             | `210`           |
-| Range Blaster            | `longblaster`            | `220`           |
-| Clash Blaster            | `clashblaster`           | `230`           |
-| Clash Blaster neo        | `clashblaster_neo`       | `231`           |
-| Rapid Blaster            | `rapid`                  | `240`           |
-| Rapid Blaster Deco       | `rapid_deco`             | `241`           |
-| Rapid Blaster Pro        | `rapid_elite`            | `250`           |
-| Rapid Blaster Pro Deco   | `rapid_elite_deco`       | `251`           |
-| S-BLAST '92              | `sblast92`               | `260`           |
-| L-3 Nozzlenose           | `l3reelgun`              | `300`           |
-| L-3 Nozzlenose D         | `l3reelgun_d`            | `301`           |
-| H-3 Nozzlenose           | `h3reelgun`              | `310`           |
-| H-3 Nozzlenose D         | `h3reelgun_d`            | `311`           |
-| Squeezer                 | `bottlegeyser`           | `400`           |
-| Carbon Roller            | `carbon`                 | `1000`          |
-| Carbon Roller Deco       | `carbon_deco`            | `1001`          |
-| Splat Roller             | `splatroller`            | `1010`          |
-| Krak-On Splat Roller     | `splatroller_collabo`    | `1011`          |
-| Dynamo Roller            | `dynamo`                 | `1020`          |
-| Flingza Roller           | `variableroller`         | `1030`          |
-| Big Swig Roller          | `wideroller`             | `1040`          |
-| Big Swig Roller Express  | `wideroller_collabo`     | `1041`          |
-| Inkbrush                 | `pablo`                  | `1100`          |
-| Inkbrush Nouveau         | `pablo_hue`              | `1101`          |
-| Octobrush                | `hokusai`                | `1110`          |
-| Painbrush                | `fincent`                | `1120`          |
-| Classic Squiffer         | `squiclean_a`            | `2000`          |
-| Splat Charger            | `splatcharger`           | `2010`          |
-| Z+F Splat Charger        | `splatcharger_collabo`   | `2011`          |
-| Splatterscope            | `splatscope`             | `2020`          |
-| Z+F Splatterscope        | `splatscope_collabo`     | `2021`          |
-| E-liter 4K               | `liter4k`                | `2030`          |
-| E-liter 4K Scope         | `liter4k_scope`          | `2040`          |
-| Bamboozler 14 Mk I       | `bamboo14mk1`            | `2050`          |
-| Goo Tuber                | `soytuber`               | `2060`          |
-| Snipewriter 5H           | `rpen_5h`                | `2070`          |
-| Slosher                  | `bucketslosher`          | `3000`          |
-| Slosher Deco             | `bucketslosher_deco`     | `3001`          |
-| Tri-Slosher              | `hissen`                 | `3010`          |
-| Tri-Slosher Nouveau      | `hissen_hue`             | `3011`          |
-| Sloshing Machine         | `screwslosher`           | `3020`          |
-| Bloblobber               | `furo`                   | `3030`          |
-| Explosher                | `explosher`              | `3040`          |
-| Mini Splatling           | `splatspinner`           | `4000`          |
-| Zink Mini Splatling      | `splatspinner_collabo`   | `4001`          |
-| Heavy Splatling          | `barrelspinner`          | `4010`          |
-| Heavy Splatling Deco     | `barrelspinner_deco`     | `4011`          |
-| Hydra Splatling          | `hydra`                  | `4020`          |
-| Ballpoint Splatling      | `kugelschreiber`         | `4030`          |
-| Nautilus 47              | `nautilus47`             | `4040`          |
-| Dapple Dualies           | `sputtery`               | `5000`          |
-| Dapple Dualies Nouveau   | `sputtery_hue`           | `5001`          |
-| Splat Dualies            | `maneuver`               | `5010`          |
-| Glooga Dualies           | `kelvin525`              | `5020`          |
-| Dualie Squelchers        | `dualsweeper`            | `5030`          |
-| Custom Dualie Squelchers | `dualsweeper_custom`     | `5031`          |
-| Dark Tetra Dualies       | `quadhopper_black`       | `5040`          |
-| Light Tetra Dualies      | `quadhopper_white`       | `5041`          |
-| Splat Brella             | `parashelter`            | `6000`          |
-| Tenta Brella             | `campingshelter`         | `6010`          |
-| Tenta Sorella Brella     | `campingshelter_sorella` | `6011`          |
-| Undercover Brella        | `spygadget`              | `6020`          |
-| Tri-Stringer             | `tristringer`            | `7010`          |
-| REEF-LUX 450             | `lact450`                | `7020`          |
-| Splatana Stamper         | `jimuwiper`              | `8000`          |
-| Splatana Wiper           | `drivewiper`             | `8010`          |
-| Splatana Wiper Deco      | `drivewiper_deco`        | `8011`          |
+| English name                | stat.ink key             | SplatNet 3 key* |
+| --------------------------- | ------------------------ | --------------- |
+| Sploosh-o-matic             | `bold`                   | `0`             |
+| Neo Sploosh-o-matic         | `bold_neo`               | `1`             |
+| Splattershot Jr.            | `wakaba`                 | `10`            |
+| Custom Splattershot Jr.     | `momiji`                 | `11`            |
+| Splash-o-matic              | `sharp`                  | `20`            |
+| Neo Splash-o-matic          | `sharp_neo`              | `21`            |
+| Aerospray MG                | `promodeler_mg`          | `30`            |
+| Aerospray RG                | `promodeler_rg`          | `31`            |
+| Splattershot                | `sshooter`               | `40`            |
+| Tentatek Splattershot       | `sshooter_collabo`       | `41`            |
+| .52 Gal                     | `52gal`                  | `50`            |
+| Splattershot Pro            | `prime`                  | `70`            |
+| Forge Splattershot Pro      | `prime_collabo`          | `71`            |
+| N-ZAP '85                   | `nzap85`                 | `60`            |
+| N-ZAP '89                   | `nzap89`                 | `61`            |
+| .96 Gal                     | `96gal`                  | `80`            |
+| .96 Gal Deco                | `96gal_deco`             | `81`            |
+| Jet Squelcher               | `jetsweeper`             | `90`            |
+| Custom Jet Squelcher        | `jetsweeper_custom`      | `91`            |
+| Splattershot Nova           | `spaceshooter`           | `100`           |
+| Annaki Splattershot Nova    | `spaceshooter_collabo`   | `101`           |
+| Luna Blaster                | `nova`                   | `200`           |
+| Luna Blaster Neo            | `nova_neo`               | `201`           |
+| Blaster                     | `hotblaster`             | `210`           |
+| Range Blaster               | `longblaster`            | `220`           |
+| Clash Blaster               | `clashblaster`           | `230`           |
+| Clash Blaster neo           | `clashblaster_neo`       | `231`           |
+| Rapid Blaster               | `rapid`                  | `240`           |
+| Rapid Blaster Deco          | `rapid_deco`             | `241`           |
+| Rapid Blaster Pro           | `rapid_elite`            | `250`           |
+| Rapid Blaster Pro Deco      | `rapid_elite_deco`       | `251`           |
+| S-BLAST '92                 | `sblast92`               | `260`           |
+| L-3 Nozzlenose              | `l3reelgun`              | `300`           |
+| L-3 Nozzlenose D            | `l3reelgun_d`            | `301`           |
+| H-3 Nozzlenose              | `h3reelgun`              | `310`           |
+| H-3 Nozzlenose D            | `h3reelgun_d`            | `311`           |
+| Squeezer                    | `bottlegeyser`           | `400`           |
+| Carbon Roller               | `carbon`                 | `1000`          |
+| Carbon Roller Deco          | `carbon_deco`            | `1001`          |
+| Splat Roller                | `splatroller`            | `1010`          |
+| Krak-On Splat Roller        | `splatroller_collabo`    | `1011`          |
+| Dynamo Roller               | `dynamo`                 | `1020`          |
+| Gold Dynamo Roller          | `dynamo_tesla`           | `1021`          |
+| Flingza Roller              | `variableroller`         | `1030`          |
+| Big Swig Roller             | `wideroller`             | `1040`          |
+| Big Swig Roller Express     | `wideroller_collabo`     | `1041`          |
+| Inkbrush                    | `pablo`                  | `1100`          |
+| Inkbrush Nouveau            | `pablo_hue`              | `1101`          |
+| Octobrush                   | `hokusai`                | `1110`          |
+| Octobrush Nouveau           | `hokusai_hue`            | `1111`          |
+| Painbrush                   | `fincent`                | `1120`          |
+| Classic Squiffer            | `squiclean_a`            | `2000`          |
+| Splat Charger               | `splatcharger`           | `2010`          |
+| Z+F Splat Charger           | `splatcharger_collabo`   | `2011`          |
+| Splatterscope               | `splatscope`             | `2020`          |
+| Z+F Splatterscope           | `splatscope_collabo`     | `2021`          |
+| E-liter 4K                  | `liter4k`                | `2030`          |
+| E-liter 4K Scope            | `liter4k_scope`          | `2040`          |
+| Bamboozler 14 Mk I          | `bamboo14mk1`            | `2050`          |
+| Goo Tuber                   | `soytuber`               | `2060`          |
+| Custom Goo Tuber            | `soytuber_custom`        | `2061`          |
+| Snipewriter 5H              | `rpen_5h`                | `2070`          |
+| Slosher                     | `bucketslosher`          | `3000`          |
+| Slosher Deco                | `bucketslosher_deco`     | `3001`          |
+| Tri-Slosher                 | `hissen`                 | `3010`          |
+| Tri-Slosher Nouveau         | `hissen_hue`             | `3011`          |
+| Sloshing Machine            | `screwslosher`           | `3020`          |
+| Sloshing Machine Neo        | `screwslosher_neo`       | `3021`          |
+| Bloblobber                  | `furo`                   | `3030`          |
+| Bloblobber Deco             | `furo_deco`              | `3031`          |
+| Explosher                   | `explosher`              | `3040`          |
+| Dread Wringer               | `moprin`                 | `3050`          |
+| Mini Splatling              | `splatspinner`           | `4000`          |
+| Zink Mini Splatling         | `splatspinner_collabo`   | `4001`          |
+| Heavy Splatling             | `barrelspinner`          | `4010`          |
+| Heavy Splatling Deco        | `barrelspinner_deco`     | `4011`          |
+| Hydra Splatling             | `hydra`                  | `4020`          |
+| Ballpoint Splatling         | `kugelschreiber`         | `4030`          |
+| Ballpoint Splatling Nouveau | `kugelschreiber_hue`     | `4031`          |
+| Nautilus 47                 | `nautilus47`             | `4040`          |
+| Heavy Edit Splatling        | `examiner`               | `4050`          |
+| Dapple Dualies              | `sputtery`               | `5000`          |
+| Dapple Dualies Nouveau      | `sputtery_hue`           | `5001`          |
+| Splat Dualies               | `maneuver`               | `5010`          |
+| Glooga Dualies              | `kelvin525`              | `5020`          |
+| Dualie Squelchers           | `dualsweeper`            | `5030`          |
+| Custom Dualie Squelchers    | `dualsweeper_custom`     | `5031`          |
+| Dark Tetra Dualies          | `quadhopper_black`       | `5040`          |
+| Light Tetra Dualies         | `quadhopper_white`       | `5041`          |
+| Splat Brella                | `parashelter`            | `6000`          |
+| Sorella Brella              | `parashelter_sorella`    | `6001`          |
+| Tenta Brella                | `campingshelter`         | `6010`          |
+| Tenta Sorella Brella        | `campingshelter_sorella` | `6011`          |
+| Undercover Brella           | `spygadget`              | `6020`          |
+| Tri-Stringer                | `tristringer`            | `7010`          |
+| Inkline Tri-Stringer        | `tristringer_collabo`    | `7011`          |
+| REEF-LUX 450                | `lact450`                | `7020`          |
+| Splatana Stamper            | `jimuwiper`              | `8000`          |
+| Splatana Wiper              | `drivewiper`             | `8010`          |
+| Splatana Wiper Deco         | `drivewiper_deco`        | `8011`          |
 
 | English name        | stat.ink key       | SplatNet 3 key* |
 | ------------------- | ------------------ | --------------- |
 | Grizzco Blaster     | `kuma_blaster`     | `20900`         |
 | Grizzco Charger     | `kuma_charger`     | `22900`         |
-| Grizzco Slosher     | `kuma_slosher`     | `23900`         | 
+| Grizzco Slosher     | `kuma_slosher`     | `23900`         |
+| Grizzco Dualies     | `kuma_maneuver`    | `25900`         |
 | Grizzco Brella      | `kuma_brella`      | `26900`         |
 | Grizzco Stringer    | `kuma_stringer`    | `27900`         |
 | Grizzco Splatana    | `kuma_wiper`       | `28900`         | 
@@ -139,19 +152,21 @@ https://stat.ink/api-info/weapon3
 
 *Prefixed with `CoopStage-` and encoded in Base64
 
-| English name            | stat.ink key | SplatNet 3 key* |
-| ----------------------- | ------------ | --------------- |
-| Spawning Grounds        | `dam`        | `1`             |
-| Sockeye Station         | `aramaki`    | `2`             |
-| Marooner's Bay          | `donburako`  | `6`             |
-| Gone Fission Hydroplant | `meuniere`   | `7`             |
-| Jammin' Salmon Junction | `sujiko`     | `8`             |
+| English name            | stat.ink key  | SplatNet 3 key* |
+| ----------------------- | ------------- | --------------- |
+| Spawning Grounds        | `dam`         | `1`             |
+| Sockeye Station         | `aramaki`     | `2`             |
+| Salmonid Smokeyard      | `tokishirazu` | `4`             |
+| Marooner's Bay          | `donburako`   | `6`             |
+| Gone Fission Hydroplant | `meuniere`    | `7`             |
+| Jammin' Salmon Junction | `sujiko`      | `8`             |
 
 | English name            | stat.ink key          | SplatNet 3 key* |
 | ----------------------- | --------------------- | --------------- |
 | Wahoo World             | `sumeshi`, `world`    | `100`           |
 | Inkblot Art Academy     | `amabi`, `academy`    | `102`           |
 | Undertow Spillway       | `mategai`, `spillway` | `103`           |
+| Um'ami Ruins            | `nampla`, `ruins`     | `104`           |
 
 ### Ranks
 

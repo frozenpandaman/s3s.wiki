@@ -4,13 +4,13 @@ The following method can be used to intercept your phone's web traffic and grab 
  - Unrooted devices running Android 6.0 or 6.0.1 (Marshmallow)
  - Rooted devices running Android 7.0+, with mitmproxy installed into the system certificate store – either real or in an emulator
 
-To use Android Studio to create a virtual device on your computer to which you can install the app and get a cookie, see **[Installing mitmproxy on a virtual device →](#installing-mitmproxy-on-a-virtual-device)** below.
+To use Android Studio to create a virtual device on your computer to which you can install the app and get a token, see **[Installing mitmproxy on a virtual device →](#installing-mitmproxy-on-a-virtual-device)** below.
 
-The instructions on this page are only relevant if you are opting _out_ of automatic cookie generation.
+The instructions on this page are only relevant if you are opting _out_ of automatic token generation.
  
 ---
 
-### Obtaining your SplatNet cookie using mitmproxy
+### Obtaining your SplatNet tokens using mitmproxy
 
 1. Download mitmproxy by following the instructions for your operating system [here](https://docs.mitmproxy.org/stable/overview-installation/). Releases for Mac, Windows, and Linux can be found [here](https://mitmproxy.org/downloads/). If you're on macOS and have [Homebrew](https://docs.python-guide.org/starting/install3/osx/) installed, you can run `brew install mitmproxy`.
 
@@ -49,3 +49,7 @@ The instructions on this page are only relevant if you are opting _out_ of autom
 4. If necessary, follow the steps at https://httptoolkit.tech/blog/chrome-android-certificate-transparency/#how-to-fix-it. Logging into your Nintendo account in the NSO app before enabling the proxy rather than after may help you avoid needing to do this step.
 
 5. Follow steps 6–8 above.
+
+## Disclaimer
+
+You use this script and follow the above instructions at your own risk. None of the creators or contributors to s3s are responsible for anything that happens to your account(s) as a result of using s3s or obtaining your SplatNet tokens as described above.

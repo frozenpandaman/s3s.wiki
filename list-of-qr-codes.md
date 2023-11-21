@@ -4,7 +4,7 @@ These can be input into SplatNet 3 when [accessing it via your browser](https://
 
 ### List of QR codes
 
-| Title | Code | Release&nbsp;(JST) | Via | Reward |
+| Title (en & ja) | Encoded data | Release (JST) | Distribution via | Reward |
 |---|---|---|---|---|
 | **Celebrating the launch of Splatoon 3** <br>スプラトゥーン3 発売記念 | `T-70d4a447-6cca-48ca-bc77-64917edc4070` | 2022-09-09 | • [@SplatoonJP](https://twitter.com/SplatoonJP/status/1568070900490338304)<br> • [@SplatoonNA](https://twitter.com/SplatoonNA/status/1568268002730348548)<br> • Splatoon 3 Switch News Channel (Americas)<br> • [Splatoon 3 English website](https://splatoon.nintendo.com/en/news/get-an-exclusive-splashtag-banner-with-splatnet-3/) | [Splashtag banner](https://cdn.wikimg.net/en/splatoonwiki/images/6/6a/S3_Banner_901.png) |
 | **Deep Cut Concert at Nintendo Live 2022** <br>Nintendo Live 2022 バンカライブ | `T-05a02657-490f-4f39-a637-68169902e86c` | 2022-10-08 | • [@SplatoonNA](https://twitter.com/SplatoonNA/status/1578550751999455233)<br> • [@SplatoonJP](https://twitter.com/SplatoonJP/status/1578554519667224577) | [Splashtag banner](https://cdn.wikimg.net/en/splatoonwiki/images/f/fc/S3_Banner_902.png) |

@@ -1,4 +1,4 @@
-The following keys can be manually added to your `config.txt`. These are generally features that change how the script functions, more similar to user-specific settings rather than the command line arguments which may get changed each time the script is run.
+The following keys can be manually added to your `config.txt`. These are features that change how s3s functions – more similar to user-specific settings, as opposed to the command line arguments which may get changed each time the script is run.
 
 If you'd like to request support for a feature that can be enabled/disabled with an optional key, please create a [GitHub issue](https://github.com/frozenpandaman/splatnet2statink/issues/new).
 

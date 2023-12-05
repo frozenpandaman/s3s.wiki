@@ -178,7 +178,7 @@ https://stat.ink/api-info/weapon3
 | Inkblot Art Academy     | `amabi`, `academy`    | `102`           |
 | Undertow Spillway       | `mategai`, `spillway` | `103`           |
 | Um'ami Ruins            | `nampla`, `ruins`     | `104`           |
-| Barnacle & Dime         | `taraport`, `b_and_d` |                 |
+| Barnacle & Dime         | `taraport`, `b_and_d` | `105`           |
 
 ### Ranks
 

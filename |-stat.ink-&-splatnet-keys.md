@@ -26,6 +26,8 @@ https://stat.ink/api-info/stage3
 | Manta Maria          | `manta`                | `18`            |
 | Crableg Capital      | `takaashi`, `capital`  | `19`            |
 | Shipshape Cargo Co.  | `ohyo`, `cargo`        | `20`            |
+| Robo ROM-en          | `baigai`, `rom_en`     | `21`            |
+| Bluefin Depot        | `negitoro`, `depot`    | `22`            |
 
 ## Weapons
 
@@ -59,6 +61,7 @@ https://stat.ink/api-info/weapon3
 | Luna Blaster                | `nova`                   | `200`           |
 | Luna Blaster Neo            | `nova_neo`               | `201`           |
 | Blaster                     | `hotblaster`             | `210`           |
+| Custom Blaster              | `hotblaster_custom`      | `211`           |
 | Range Blaster               | `longblaster`            | `220`           |
 | Clash Blaster               | `clashblaster`           | `230`           |
 | Clash Blaster neo           | `clashblaster_neo`       | `231`           |
@@ -67,11 +70,13 @@ https://stat.ink/api-info/weapon3
 | Rapid Blaster Pro           | `rapid_elite`            | `250`           |
 | Rapid Blaster Pro Deco      | `rapid_elite_deco`       | `251`           |
 | S-BLAST '92                 | `sblast92`               | `260`           |
+| S-BLAST '91                 | `sblast91`               | `261`           |
 | L-3 Nozzlenose              | `l3reelgun`              | `300`           |
 | L-3 Nozzlenose D            | `l3reelgun_d`            | `301`           |
 | H-3 Nozzlenose              | `h3reelgun`              | `310`           |
 | H-3 Nozzlenose D            | `h3reelgun_d`            | `311`           |
 | Squeezer                    | `bottlegeyser`           | `400`           |
+| Foil Squeezer               | `bottlegeyser_foil`      | `401`           |
 | Carbon Roller               | `carbon`                 | `1000`          |
 | Carbon Roller Deco          | `carbon_deco`            | `1001`          |
 | Splat Roller                | `splatroller`            | `1010`          |
@@ -86,6 +91,7 @@ https://stat.ink/api-info/weapon3
 | Octobrush                   | `hokusai`                | `1110`          |
 | Octobrush Nouveau           | `hokusai_hue`            | `1111`          |
 | Painbrush                   | `fincent`                | `1120`          |
+| Painbrush Nouveau           | `fincent_hue`            | `1121`          |
 | Classic Squiffer            | `squiclean_a`            | `2000`          |
 | Splat Charger               | `splatcharger`           | `2010`          |
 | Z+F Splat Charger           | `splatcharger_collabo`   | `2011`          |
@@ -97,6 +103,7 @@ https://stat.ink/api-info/weapon3
 | Goo Tuber                   | `soytuber`               | `2060`          |
 | Custom Goo Tuber            | `soytuber_custom`        | `2061`          |
 | Snipewriter 5H              | `rpen_5h`                | `2070`          |
+| Snipewriter 5B              | `rpen_5b`                | `2071`          |
 | Slosher                     | `bucketslosher`          | `3000`          |
 | Slosher Deco                | `bucketslosher_deco`     | `3001`          |
 | Tri-Slosher                 | `hissen`                 | `3010`          |
@@ -119,6 +126,7 @@ https://stat.ink/api-info/weapon3
 | Dapple Dualies              | `sputtery`               | `5000`          |
 | Dapple Dualies Nouveau      | `sputtery_hue`           | `5001`          |
 | Splat Dualies               | `maneuver`               | `5010`          |
+| Enperry Splat Dualies       | `maneuver_collabo`       | `5011`          |
 | Glooga Dualies              | `kelvin525`              | `5020`          |
 | Dualie Squelchers           | `dualsweeper`            | `5030`          |
 | Custom Dualie Squelchers    | `dualsweeper_custom`     | `5031`          |
@@ -129,10 +137,13 @@ https://stat.ink/api-info/weapon3
 | Tenta Brella                | `campingshelter`         | `6010`          |
 | Tenta Sorella Brella        | `campingshelter_sorella` | `6011`          |
 | Undercover Brella           | `spygadget`              | `6020`          |
+| Undercover Sorella Brella   | `spygadget_sorella`      | `6021`          |
 | Tri-Stringer                | `tristringer`            | `7010`          |
 | Inkline Tri-Stringer        | `tristringer_collabo`    | `7011`          |
 | REEF-LUX 450                | `lact450`                | `7020`          |
+| REEF-LUX 450 Deco           | `lact450_deco`           | `7020`          |
 | Splatana Stamper            | `jimuwiper`              | `8000`          |
+| Neo Splatana Stamper        | `jimuwiper_hue`          | `8001`          |
 | Splatana Wiper              | `drivewiper`             | `8010`          |
 | Splatana Wiper Deco         | `drivewiper_deco`        | `8011`          |
 
@@ -167,6 +178,7 @@ https://stat.ink/api-info/weapon3
 | Inkblot Art Academy     | `amabi`, `academy`    | `102`           |
 | Undertow Spillway       | `mategai`, `spillway` | `103`           |
 | Um'ami Ruins            | `nampla`, `ruins`     | `104`           |
+| Barnacle & Dime         | `taraport`, `b_and_d` |                 |
 
 ### Ranks
 
@@ -206,11 +218,14 @@ https://stat.ink/api-info/boss-salmonid3
 | Goldie          | `kin_shake`    | `15`            |
 | Griller         | `grill`        | `17`            |
 | Mudmouth        | `doro_shake`   | `20`            |
+| Chinook         | `shake_copter` | N/A             |
+| Mothership      | `hakobiya`     | N/A            |
 
 | English name | stat.ink key | SplatNet 3 key* |
 | ------------ | ------------ | --------------- |
 | Cohozuna     | `yokozuna`   | `23`            |
 | Horrorboros  | `tatsu`      | `24`            |
+| Megalodontia | `jaw`        | `25`            |
 
 ### Event waves
 

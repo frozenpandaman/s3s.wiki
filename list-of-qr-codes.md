@@ -1,4 +1,4 @@
-These can be input into SplatNet 3 when [accessing it via your browser](https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3) to redeem in-game rewards. See [Inkipedia](https://splatoonwiki.org/wiki/List_of_post-release_content_in_Splatoon_3#QR_codes) for more information.
+These can be input into SplatNet 3 when [accessing it via your browser](https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3) to redeem in-game rewards. See [Inkipedia](https://splatoonwiki.org/wiki/List_of_post-release_content_in_Splatoon_3#QR_codes) or [this Japanese wiki page](https://wikiwiki.jp/splatoon3mix/QR%E3%82%B3%E3%83%BC%E3%83%89%E3%83%BB%E3%82%B3%E3%83%BC%E3%83%89%E4%B8%80%E8%A6%A7) for more information.
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/7245874/202697914-f0196876-fed9-4cd3-89f6-b29499982785.png">
 

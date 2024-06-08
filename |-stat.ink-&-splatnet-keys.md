@@ -1,3 +1,5 @@
+Up-to-date as of Ver.6.1.0 (2024-01-25). IDs for content added after this date can be found [here](https://leanny.github.io/splat3/database.html).
+
 ## Stages
 
 https://stat.ink/api-info/stage3
@@ -150,6 +152,7 @@ https://stat.ink/api-info/weapon3
 | English name        | stat.ink key       | SplatNet 3 key* |
 | ------------------- | ------------------ | --------------- |
 | Grizzco Blaster     | `kuma_blaster`     | `20900`         |
+| Grizzco Roller      | `kuma_roller`      | `22900`         |
 | Grizzco Charger     | `kuma_charger`     | `22900`         |
 | Grizzco Slosher     | `kuma_slosher`     | `23900`         |
 | Grizzco Dualies     | `kuma_maneuver`    | `25900`         |

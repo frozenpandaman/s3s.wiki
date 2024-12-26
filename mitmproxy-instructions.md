@@ -1,4 +1,4 @@
-**Mid-2024 update:** The below is out-of-date (root now needs to avoid being detected on Android virtual devices) and following these instructions may no longer be possible. See [#187](https://github.com/frozenpandaman/s3s/issues/187) for discussion.
+**December 2024 update:** The below instructions are out-of-date (root now needs to avoid being detected on Android virtual devices). Please see [#198](https://github.com/frozenpandaman/s3s/issues/198) for discussion and updated steps.
 
 ---
 
